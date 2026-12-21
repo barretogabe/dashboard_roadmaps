@@ -274,19 +274,23 @@ class TestRedeNAPeNPrescriptionPlatform(unittest.TestCase):
         self.assertIn('dn4', scales)
         self.assertIn('tug', scales)
 
-        # Cada escala deve possuir procedimentos passo a passo, MCID e ABNT
+        # Cada escala deve possuir procedimentos passo a passo, MCID e referência original
         for k, sc in scales.items():
             self.assertTrue(len(sc.get('procedimento_passo_a_passo', [])) > 0, f"Escala {k} sem passos")
             self.assertIn('mcid', sc, f"Escala {k} sem MCID")
-            self.assertIn('referencia_abnt', sc, f"Escala {k} sem referência ABNT")
+            self.assertIn('referencia_abnt', sc, f"Escala {k} sem referência original")
+            self.assertIn('doi_brasil', sc, f"Escala {k} sem campo doi_brasil")
+            self.assertIn('link_validacao_brasil', sc, f"Escala {k} sem campo link_validacao_brasil")
 
-        # HTML: Seletor de idioma retrátil oficial e Drawer do Guia Clínico
+        # HTML: Seletor de idioma retrátil oficial e Drawer do Guia Clínico sem menções ABNT
         with open(html_file, 'r', encoding='utf-8') as f:
             html = f.read()
         self.assertIn('langDropdownWrapper', html)
         self.assertIn('langCapsuleBtn', html)
         self.assertIn('langMenuExpanded', html)
         self.assertIn('scaleGuideDrawer', html)
+        self.assertIn('scaleGuideValidacaoBrasilLink', html)
+        self.assertNotIn('ABNT', html)
         self.assertIn('btnOpenScaleGuideCalc', html)
         # Ausência da primeira ocorrência (ao lado da escala) e das dicas em botões conforme pedido
         self.assertNotIn('btnOpenScaleGuideMain', html)
@@ -1007,16 +1011,24 @@ class TestRedeNAPeNPrescriptionPlatform(unittest.TestCase):
         self.assertIn(pem_doi, html)
         self.assertIn(pem_doi, raw_json)
 
-        # 3. 54 escalas oficiais (incluindo star_cancellation e psqi), UPDRS-III ON e restrição privativa de psicólogos
-        self.assertEqual(len(scales), 54)
+        # 3. 67 escalas oficiais (incluindo star_cancellation, psqi e as 13 escalas adicionadas), DOIs de validação no Brasil, UPDRS-III ON e restrição privativa de psicólogos
+        self.assertEqual(len(scales), 67)
+        self.assertNotIn('ABNT', engine_js)
         self.assertIn('star_cancellation', scales)
         self.assertEqual(scales['star_cancellation'].get('doi'), '10.1080/09602019108401377')
         self.assertIn('psqi', scales)
         self.assertEqual(scales['psqi'].get('doi'), '10.1016/0165-1781(89)90047-4')
+        self.assertEqual(scales['psqi'].get('doi_brasil'), '10.1016/j.sleep.2010.04.020')
+        self.assertEqual(scales['fma_ue'].get('doi_brasil'), '10.1590/S1413-35552006000200007')
+        self.assertEqual(scales['fma_le'].get('doi_brasil'), '10.1590/S1413-35552006000200007')
+        self.assertEqual(scales['fma_le'].get('doi'), '10.2340/1650197771331')
+        self.assertEqual(scales['ham_a'].get('doi_brasil'), '')
+        for new_k in ['mrc', 'mini_bestest', 'dgi', 'nrs', 'tc6min', 'v_rqol', 'ddk', 'das', 'tavec', 'fer', 'gars_2', 'vabs', 'cgi']:
+            self.assertIn(new_k, scales, f"Escala nova ausente: {new_k}")
         updrs_str = json.dumps(scales['updrs_iii'], ensure_ascii=False)
         self.assertIn('estado ON', updrs_str)
         self.assertNotIn('estado OFF', updrs_str)
-        for priv_key in ['d2_psico', 'wais_digitos', 'teste_trilhas']:
+        for priv_key in ['d2_psico', 'wais_digitos', 'teste_trilhas', 'tavec']:
             self.assertTrue(scales[priv_key].get('uso_privativo_psicologo'), f"Flag ausente em {priv_key}")
         self.assertIn('uso_privativo_psicologo', app_js)
         self.assertIn('Lei nº 4.119/1962', app_js)
@@ -1133,10 +1145,12 @@ var deltaTept15 = eng.calculateDelta(60, 51, sPcl, mTept);
 var evalTept15 = eng.evaluateClinicalResponse(deltaTept15, 'boa');
 assert(evalTept15.recommendationType !== 'success', 'RM18 <25% must not be success');
 
-// E. Todas as 54 escalas presentes no NAPEN_SCALE_GUIDE (incluindo star_cancellation e psqi)
-assert(Object.keys(window.NAPEN_SCALE_GUIDE).length === 54, 'Expected 54 scales in JS guide');
+// E. Todas as 67 escalas presentes no NAPEN_SCALE_GUIDE (incluindo validações no Brasil e 13 novas escalas)
+assert(Object.keys(window.NAPEN_SCALE_GUIDE).length === 67, 'Expected 67 scales in JS guide');
 assert(Boolean(window.NAPEN_SCALE_GUIDE.star_cancellation), 'star_cancellation missing in JS guide');
 assert(Boolean(window.NAPEN_SCALE_GUIDE.psqi), 'psqi missing in JS guide');
+assert(window.NAPEN_SCALE_GUIDE.fma_ue.doi_brasil === '10.1590/S1413-35552006000200007', 'fma_ue doi_brasil missing');
+assert(Boolean(window.NAPEN_SCALE_GUIDE.mrc && window.NAPEN_SCALE_GUIDE.mini_bestest && window.NAPEN_SCALE_GUIDE.tc6min && window.NAPEN_SCALE_GUIDE.cgi), 'New roadmap scales missing in JS guide');
 print('JSC_SUITE_OK');
 '''
             with tempfile.NamedTemporaryFile('w', suffix='.js', encoding='utf-8', delete=False) as tf:

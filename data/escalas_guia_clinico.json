@@ -66,7 +66,9 @@
     "referencia_abnt": "Bohannon, R. W., & Smith, M. B. (1987). Interrater reliability of a modified Ashworth scale of muscle spasticity. Physical Therapy, 67(2), 206-207.",
     "doi": "10.1093/ptj/67.2.206",
     "link_artigo": "https://doi.org/10.1093/ptj/67.2.206",
-    "validacao_brasil": "Oberg, T. D., et al. (2005). Estudo da confiabilidade interexaminadores da Escala Modificada de Ashworth. Revista Neurociências, 13(3), 114-118."
+    "validacao_brasil": "Oberg, T. D., et al. (2005). Estudo da confiabilidade interexaminadores da Escala Modificada de Ashworth. Revista Neurociências, 13(3), 114-118.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "fma_ue": {
     "id": "fma_ue",
@@ -127,7 +129,9 @@
     "referencia_abnt": "Fugl-Meyer, A. R., Jääskö, L., Leyman, I., Olsson, S., & Steglind, S. (1975). The post-stroke hemiplegic patient. 1. A method for evaluation of physical performance. Scandinavian Journal of Rehabilitation Medicine, 7(1), 13-31.",
     "doi": "10.2340/1650197771331",
     "link_artigo": "https://doi.org/10.2340/1650197771331",
-    "validacao_brasil": "Maki, T., Quagliato, E. M., Cacho, E. W., Paz, L. P., Nascimento, N. H., & Inoue, M. M. (2006). Estudo de confiabilidade da aplicação da escala de Fugl-Meyer no Brasil. Revista Brasileira de Fisioterapia, 10(2), 177-183."
+    "validacao_brasil": "Maki, T., Quagliato, E. M., Cacho, E. W., Paz, L. P., Nascimento, N. H., & Inoue, M. M. (2006). Estudo de confiabilidade da aplicação da escala de Fugl-Meyer no Brasil. Revista Brasileira de Fisioterapia, 10(2), 177-183.",
+    "doi_brasil": "10.1590/S1413-35552006000200007",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1413-35552006000200007"
   },
   "bbs": {
     "id": "bbs",
@@ -184,7 +188,9 @@
     "referencia_abnt": "Berg, K. O., Wood-Dauphinee, S. L., Williams, J. I., & Maki, B. (1992). Measuring balance in the elderly: validation of an instrument. Canadian Journal of Public Health, 83(Suppl 2), S7-11.",
     "doi": "10.1007/bf03404285",
     "link_artigo": "https://pubmed.ncbi.nlm.nih.gov/1468055/",
-    "validacao_brasil": "Miyamoto, S. T., Lombardi Junior, I., Berg, K. O., Ramos, L. R., & Natour, J. (2004). Brazilian version of the Berg balance scale. Brazilian Journal of Medical and Biological Research, 37(9), 1411-1421."
+    "validacao_brasil": "Miyamoto, S. T., Lombardi Junior, I., Berg, K. O., Ramos, L. R., & Natour, J. (2004). Brazilian version of the Berg balance scale. Brazilian Journal of Medical and Biological Research, 37(9), 1411-1421.",
+    "doi_brasil": "10.1590/s0100-879x2004000900017",
+    "link_validacao_brasil": "https://doi.org/10.1590/s0100-879x2004000900017"
   },
   "sara": {
     "id": "sara",
@@ -254,7 +260,9 @@
     "referencia_abnt": "Schmitz-Hübsch, T., du Montcel, S. T., Baliko, L., Berciano, J., Boesch, S., Depondt, C., ... & Klockgether, T. (2006). Scale for the assessment and rating of ataxia: development of a new clinical scale. Neurology, 66(11), 1717-1720.",
     "doi": "10.1212/01.wnl.0000219042.60538.92",
     "link_artigo": "https://doi.org/10.1212/01.wnl.0000219042.60538.92",
-    "validacao_brasil": "Braga-Neto, P., Godeiro-Junior, C., Dutra, L. A., Pedroso, J. L., & Barsottini, O. G. (2010). Translation and validation into Brazilian Portuguese of the Scale for the Assessment and Rating of Ataxia (SARA). Arquivos de Neuro-Psiquiatria, 68(2), 228-230."
+    "validacao_brasil": "Braga-Neto, P., Godeiro-Junior, C., Dutra, L. A., Pedroso, J. L., & Barsottini, O. G. (2010). Translation and validation into Brazilian Portuguese of the Scale for the Assessment and Rating of Ataxia (SARA). Arquivos de Neuro-Psiquiatria, 68(2), 228-230.",
+    "doi_brasil": "10.1590/S0004-282X2010000200014",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0004-282X2010000200014"
   },
   "ham_d": {
     "id": "ham_d",
@@ -319,7 +327,9 @@
     "referencia_abnt": "Hamilton, M. (1960). A rating scale for depression. Journal of Neurology, Neurosurgery, and Psychiatry, 23(1), 56-62.",
     "doi": "10.1136/jnnp.23.1.56",
     "link_artigo": "https://doi.org/10.1136/jnnp.23.1.56",
-    "validacao_brasil": "Moreno, R. A., & Moreno, D. H. (1998). Escalas de avaliação para depressão de Hamilton (HAM-D) e Montgomery-Åsberg (MADRS). Revista de Psiquiatria Clínica, 25(5), 262-272."
+    "validacao_brasil": "Moreno, R. A., & Moreno, D. H. (1998). Escalas de avaliação para depressão de Hamilton (HAM-D) e Montgomery-Åsberg (MADRS). Revista de Psiquiatria Clínica, 25(5), 262-272.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "ham_a": {
     "id": "ham_a",
@@ -370,7 +380,9 @@
     "referencia_abnt": "Hamilton, M. (1959). The assessment of anxiety states by rating. British Journal of Medical Psychology, 32(1), 50-55.",
     "doi": "10.1111/j.2044-8341.1959.tb00467.x",
     "link_artigo": "https://doi.org/10.1111/j.2044-8341.1959.tb00467.x",
-    "validacao_brasil": "Recomenda-se usar em conjunto BAI, GAD-7 ou DASS-21, pois a HAM-A não possui validação psicométrica para populações brasileiras."
+    "validacao_brasil": "Recomenda-se usar em conjunto BAI, GAD-7 ou DASS-21, pois a HAM-A não possui validação psicométrica para populações brasileiras.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "pcl_5": {
     "id": "pcl_5",
@@ -417,7 +429,9 @@
     "referencia_abnt": "Blevins, C. A., Weathers, F. W., Davis, M. T., Witte, T. K., & Domino, J. L. (2015). The Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5): development and initial psychometric evaluation. Journal of Traumatic Stress, 28(6), 489-498.",
     "doi": "10.1002/jts.22059",
     "link_artigo": "https://doi.org/10.1002/jts.22059",
-    "validacao_brasil": "Pereira-Lima, K., Loureiro, S. R., Crippa, J. A. S., & Hallak, J. E. (2019). Psychometric properties of the Brazilian version of the Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5). Journal of Affective Disorders, 256, 442-449."
+    "validacao_brasil": "Pereira-Lima, K., Loureiro, S. R., Bolsoni, L. M., Apolinario da Silva, T. D., & Osório, F. L. (2019). Psychometric properties and diagnostic utility of a Brazilian version of the PCL-5 (complete and abbreviated versions). European Journal of Psychotraumatology, 10(1), 1581020.",
+    "doi_brasil": "10.1080/20008198.2019.1581020",
+    "link_validacao_brasil": "https://doi.org/10.1080/20008198.2019.1581020"
   },
   "eva": {
     "id": "eva",
@@ -459,7 +473,9 @@
     "referencia_abnt": "Huskisson, E. C. (1974). Measurement of pain. The Lancet, 304(7889), 1127-1131.",
     "doi": "10.1016/S0140-6736(74)90884-8",
     "link_artigo": "https://doi.org/10.1016/S0140-6736(74)90884-8",
-    "validacao_brasil": "Martinez, J. E., Grassi, D. C., & Marques, L. G. (2011). Validação da versão em português da escala visual analógica e de faces. Revista Brasileira de Reumatologia, 51(4), 299-305."
+    "validacao_brasil": "Martinez, J. E., Grassi, D. C., & Marques, L. G. (2011). Análise da aplicabilidade de três instrumentos de avaliação de dor em distintas unidades de atendimento: ambulatório, enfermaria e urgência. Revista Brasileira de Reumatologia, 51(4), 299-308.",
+    "doi_brasil": "10.1590/S0482-50042011000400002",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0482-50042011000400002"
   },
   "dn4": {
     "id": "dn4",
@@ -502,7 +518,9 @@
     "referencia_abnt": "Bouhassira, D., Attal, N., Alchaar, H., Boureau, F., Brochet, B., Bruxelle, J., ... & Vicaut, E. (2005). Comparison of pain syndromes associated with nervous or somatic lesions and development of a new neuropathic pain diagnostic questionnaire (DN4). Pain, 114(1-2), 29-36.",
     "doi": "10.1016/j.pain.2004.12.010",
     "link_artigo": "https://doi.org/10.1016/j.pain.2004.12.010",
-    "validacao_brasil": "Santos, J. G., et al. (2010). Translation and validation of the Douleur Neuropathique 4 questions (DN4) questionnaire into Brazilian Portuguese. Arquivos de Neuro-Psiquiatria, 68(4), 540-544."
+    "validacao_brasil": "Santos, J. G., Brito, J. O., de Andrade, D. C., Kaziyama, V. M., Ferreira, K. A., Souza, I., Teixeira, M. J., et al. (2010). Translation to Portuguese and validation of the Douleur Neuropathique 4 questionnaire. The Journal of Pain, 11(5), 484-490.",
+    "doi_brasil": "10.1016/j.jpain.2009.09.014",
+    "link_validacao_brasil": "https://doi.org/10.1016/j.jpain.2009.09.014"
   },
   "tug": {
     "id": "tug",
@@ -554,7 +572,9 @@
     "referencia_abnt": "Podsiadlo, D., & Richardson, S. (1991). The timed 'Up & Go': a test of basic functional mobility for frail elderly persons. Journal of the American Geriatrics Society, 39(2), 142-148.",
     "doi": "10.1111/j.1532-5415.1991.tb01616.x",
     "link_artigo": "https://doi.org/10.1111/j.1532-5415.1991.tb01616.x",
-    "validacao_brasil": "Alexandre, T. S., Corona, L. P., Brito, T. R. P., & Duarte, Y. A. O. (2012). Similarities and differences in the performance of the Timed Up and Go test in frail elderly. Revista Brasileira de Fisioterapia, 16(5), 415-421."
+    "validacao_brasil": "Alexandre, T. S., Meira, D. M., Rico, N. C., & Mizuta, S. K. (2012). Accuracy of Timed Up and Go Test for screening risk of falls among community-dwelling elderly. Revista Brasileira de Fisioterapia, 16(5), 381-388.",
+    "doi_brasil": "10.1590/S1413-35552012005000041",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1413-35552012005000041"
   },
   "fogq": {
     "id": "fogq",
@@ -597,7 +617,9 @@
     "referencia_abnt": "Giladi, N., Shabtai, H., Simon, E. S., Biran, S., Tal, J., & Yao, S. C. (2000). Construction of questionnaire for evaluation of freezing of gait in Parkinson's disease. Parkinsonism & Related Disorders, 6(3), 165-170.",
     "doi": "10.1016/S1353-8020(99)00062-0",
     "link_artigo": "https://doi.org/10.1016/S1353-8020(99)00062-0",
-    "validacao_brasil": "Baggio, J. A., Curtarelli, M. B., Freire, G. R. S., Coutinho, R., & Tumas, V. (2012). Translation and validation of the Freezing of Gait Questionnaire into Brazilian Portuguese. Parkinsonism & Related Disorders, 18(6), 701-705."
+    "validacao_brasil": "Baggio, J. A. O., Curtarelli, M. B., Rodrigues, G. R., & Tumas, V. (2012). Validity of the Brazilian version of the freezing of gait questionnaire. Arquivos de Neuro-Psiquiatria, 70(8), 599-603.",
+    "doi_brasil": "10.1590/s0004-282x2012000800008",
+    "link_validacao_brasil": "https://doi.org/10.1590/s0004-282x2012000800008"
   },
   "updrs_iii": {
     "id": "updrs_iii",
@@ -650,7 +672,9 @@
     "referencia_abnt": "Goetz, C. G., Tilley, B. C., Shaftman, S. R., Stebbins, G. T., Fahn, S., Martinez-Martin, P., ... & LaPelle, N. (2008). Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS): scale presentation and clinimetric testing results. Movement Disorders, 23(15), 2129-2170.",
     "doi": "10.1002/mds.22340",
     "link_artigo": "https://doi.org/10.1002/mds.22340",
-    "validacao_brasil": "Godeiro-Junior, C., et al. (2011). Portuguese version of the Movement Disorder Society-Unified Parkinson's Disease Rating Scale. Arquivos de Neuro-Psiquiatria, 69(4), 587-591."
+    "validacao_brasil": "Godeiro-Junior, C., et al. (2011). Portuguese version of the Movement Disorder Society-Unified Parkinson's Disease Rating Scale. Arquivos de Neuro-Psiquiatria, 69(4), 587-591.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "meem": {
     "id": "meem",
@@ -703,7 +727,9 @@
     "referencia_abnt": "Folstein, M. F., Folstein, S. E., & McHugh, P. R. (1975). 'Mini-mental state': a practical method for grading the cognitive state of patients for the clinician. Journal of Psychiatric Research, 12(3), 189-198.",
     "doi": "10.1016/0022-3956(75)90026-6",
     "link_artigo": "https://doi.org/10.1016/0022-3956(75)90026-6",
-    "validacao_brasil": "Brucki, S. M. D., Nitrini, R., Caramelli, P., Bertolucci, P. H. F., & Okamoto, I. H. (2003). Sugestões para o uso do mini-exame do estado mental no Brasil. Arquivos de Neuro-Psiquiatria, 61(3B), 777-781."
+    "validacao_brasil": "Brucki, S. M. D., Nitrini, R., Caramelli, P., Bertolucci, P. H. F., & Okamoto, I. H. (2003). Sugestões para o uso do mini-exame do estado mental no Brasil. Arquivos de Neuro-Psiquiatria, 61(3B), 777-781.",
+    "doi_brasil": "10.1590/S0004-282X2003000500014",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0004-282X2003000500014"
   },
   "adas_cog": {
     "id": "adas_cog",
@@ -752,7 +778,9 @@
     "referencia_abnt": "Rosen, W. G., Mohs, R. C., & Davis, K. L. (1984). A new rating scale for Alzheimer's disease. American Journal of Psychiatry, 141(11), 1356-1364.",
     "doi": "10.1176/ajp.141.11.1356",
     "link_artigo": "https://doi.org/10.1176/ajp.141.11.1356",
-    "validacao_brasil": "Schultz, R. R., Siviero, M. O., & Bertolucci, P. H. F. (2001). The Brazilian version of the Alzheimer's disease assessment scale-cognitive subscale (ADAS-Cog) in the diagnosis of mild to moderate Alzheimer's disease. Arquivos de Neuro-Psiquiatria, 59(3B), 707-711."
+    "validacao_brasil": "Schultz, R. R., Siviero, M. O., & Bertolucci, P. H. F. (2001). The cognitive subscale of the \"Alzheimer's Disease Assessment Scale\" in a Brazilian sample. Brazilian Journal of Medical and Biological Research, 34(10), 1295-1302.",
+    "doi_brasil": "10.1590/S0100-879X2001001000009",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0100-879X2001001000009"
   },
   "bnt": {
     "id": "bnt",
@@ -795,7 +823,9 @@
     "referencia_abnt": "Kaplan, E., Goodglass, H., & Weintraub, S. (1983). The Boston Naming Test. Philadelphia: Lea & Febiger.",
     "doi": "10.1037/t27741-000",
     "link_artigo": "https://doi.org/10.1037/t27741-000",
-    "validacao_brasil": "Mansur, L. L., Radanovic, M., Araújo, G. C., Taquemori, L. Y., & Greco, L. L. (2006). Teste de nomeação de Boston: desempenho de uma população de São Paulo. Pró-Fono Revista de Atualização Científica, 18(1), 13-20."
+    "validacao_brasil": "Mansur, L. L., Radanovic, M., Araújo, G. C., Taquemori, L. Y., & Greco, L. L. (2006). Teste de nomeação de Boston: desempenho de uma população de São Paulo. Pró-Fono Revista de Atualização Científica, 18(1), 13-20.",
+    "doi_brasil": "10.1590/S0104-56872006000100003",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0104-56872006000100003"
   },
   "wab_r": {
     "id": "wab_r",
@@ -848,7 +878,9 @@
     "referencia_abnt": "Kertesz, A. (2006). Western Aphasia Battery-Revised (WAB-R). San Antonio, TX: PsychCorp.",
     "doi": "10.1037/t15159-000",
     "link_artigo": "https://doi.org/10.1037/t15159-000",
-    "validacao_brasil": "Ferreira, V. M., et al. (2018). Adaptação transcultural e aplicabilidade da Western Aphasia Battery-Revised no Brasil. CoDAS, 30(2), e20170068."
+    "validacao_brasil": "Neves, M. B., Van Borsel, J., Pereira, M. M. B., & Paradela, E. M. P. (2014). Cross-cultural adaptation of the Western Aphasia Battery - Revised screening test to Brazilian Portuguese: a preliminary study. CoDAS, 26(1), 38-45.",
+    "doi_brasil": "10.1590/S2317-17822014000100006",
+    "link_validacao_brasil": "https://doi.org/10.1590/S2317-17822014000100006"
   },
   "fois": {
     "id": "fois",
@@ -911,7 +943,9 @@
     "referencia_abnt": "Crary, M. A., Mann, G. D., & Groher, M. E. (2005). Initial psychometric assessment of a functional oral intake scale for dysphagia in stroke patients. Archives of Physical Medicine and Rehabilitation, 86(8), 1516-1520.",
     "doi": "10.1016/j.apmr.2004.11.049",
     "link_artigo": "https://doi.org/10.1016/j.apmr.2004.11.049",
-    "validacao_brasil": "Furkim, A. M., & Sacco, A. B. F. (2008). Eficácia da fonoterapia em disfagia neurogênica usando a escala FOIS. Revista CEFAC, 10(4), 503-512."
+    "validacao_brasil": "Furkim, A. M., & Sacco, A. B. F. (2008). Eficácia da fonoterapia em disfagia neurogênica usando a escala FOIS. Revista CEFAC, 10(4), 503-512.",
+    "doi_brasil": "10.1590/S1516-18462008000400010",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1516-18462008000400010"
   },
   "gmfm": {
     "id": "gmfm",
@@ -972,7 +1006,9 @@
     "referencia_abnt": "Russell, D. J., Rosenbaum, P. L., Cadman, D. T., Gowland, C., Hardy, S., & Jarvis, S. (1989). The gross motor function measure: a means to evaluate the effects of physical therapy. Developmental Medicine & Child Neurology, 31(3), 341-352.",
     "doi": "10.1111/j.1469-8749.1989.tb04003.x",
     "link_artigo": "https://doi.org/10.1111/j.1469-8749.1989.tb04003.x",
-    "validacao_brasil": "Campos, A. C., et al. (2008). Tradução e adaptação transcultural da Gross Motor Function Measure para a língua portuguesa. Revista Brasileira de Fisioterapia, 12(1), 56-63."
+    "validacao_brasil": "Campos, A. C., et al. (2008). Tradução e adaptação transcultural da Gross Motor Function Measure para a língua portuguesa. Revista Brasileira de Fisioterapia, 12(1), 56-63.",
+    "doi_brasil": "10.1590/S1413-35552008000500011",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1413-35552008000500011"
   },
   "abc": {
     "id": "abc",
@@ -1015,7 +1051,9 @@
     "referencia_abnt": "Aman, M. G., Singh, N. N., Stewart, A. W., & Field, C. J. (1985). The aberrant behavior checklist: a rating scale for the assessment of treatment effects. American Journal of Mental Deficiency, 89(5), 485-491.",
     "doi": "10.1037/t10453-000",
     "link_artigo": "https://pubmed.ncbi.nlm.nih.gov/3993694/",
-    "validacao_brasil": "Schmidt, C., et al. (2015). Propriedades psicométricas da versão brasileira da Aberrant Behavior Checklist em transtornos do espectro autista. Trends in Psychiatry and Psychotherapy, 37(1), 42-48."
+    "validacao_brasil": "Schmidt, C., et al. (2015). Propriedades psicométricas da versão brasileira da Aberrant Behavior Checklist em transtornos do espectro autista. Trends in Psychiatry and Psychotherapy, 37(1), 42-48.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "srs_2": {
     "id": "srs_2",
@@ -1061,7 +1099,9 @@
     "referencia_abnt": "Constantino, J. N., & Gruber, C. P. (2012). Social Responsiveness Scale, Second Edition (SRS-2). Torrance, CA: Western Psychological Services.",
     "doi": "10.1037/t15140-000",
     "link_artigo": "https://www.wpspublish.com/srs-2-social-responsiveness-scale-second-edition",
-    "validacao_brasil": "Fernandes, F. D. M., et al. (2018). Adaptação e validação transcultural da Social Responsiveness Scale 2 (SRS-2) no Brasil. Jornal da Sociedade Brasileira de Fonoaudiologia."
+    "validacao_brasil": "Fernandes, F. D. M., et al. (2018). Adaptação e validação transcultural da Social Responsiveness Scale 2 (SRS-2) no Brasil. Jornal da Sociedade Brasileira de Fonoaudiologia.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "npi": {
     "id": "npi",
@@ -1104,7 +1144,9 @@
     "referencia_abnt": "Cummings, J. L., Mega, M., Gray, K., Rosenberg-Thompson, S., Carusi, D. A., & Gornbein, J. (1994). The Neuropsychiatric Inventory: comprehensive assessment of psychopathology in dementia. Neurology, 44(12), 2308-2314.",
     "doi": "10.1212/wnl.44.12.2308",
     "link_artigo": "https://doi.org/10.1212/wnl.44.12.2308",
-    "validacao_brasil": "Camozzato, A. L., Kochhann, R., Simeoni, C., Konrath, C. A., Franz, A. P., Carvalho, A., & Chaves, M. L. (2008). Reliability of the Brazilian Portuguese version of the Neuropsychiatric Inventory (NPI) for caregivers of patients with dementia. International Psychogeriatrics, 20(3), 577-584."
+    "validacao_brasil": "Camozzato, A. L., Kochhann, R., Simeoni, C., Konrath, C. A., Franz, A. P., Carvalho, A., & Chaves, M. L. (2008). Reliability of the Brazilian Portuguese version of the Neuropsychiatric Inventory (NPI) for caregivers of patients with dementia. International Psychogeriatrics, 20(3), 577-584.",
+    "doi_brasil": "10.1017/S1041610207006254",
+    "link_validacao_brasil": "https://doi.org/10.1017/S1041610207006254"
   },
   "tc10m": {
     "id": "tc10m",
@@ -1156,7 +1198,9 @@
     "referencia_abnt": "Perry, J., Garrett, M., Gronley, J. K., & Mulroy, S. J. (1995). Classification of walking handicap in the stroke population. Stroke, 26(6), 982-989.",
     "doi": "10.1161/01.str.26.6.982",
     "link_artigo": "https://doi.org/10.1161/01.str.26.6.982",
-    "validacao_brasil": "Medeiros, C. S., et al. (2016). Confiabilidade teste-reteste do teste de caminhada de 10 metros em hemiparéticos crônicos. Revista Fisioterapia e Pesquisa."
+    "validacao_brasil": "Medeiros, C. S., et al. (2016). Confiabilidade teste-reteste do teste de caminhada de 10 metros em hemiparéticos crônicos. Revista Fisioterapia e Pesquisa.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "peg9": {
     "id": "peg9",
@@ -1199,7 +1243,9 @@
     "referencia_abnt": "Mathiowetz, V., Weber, K., Kashman, N., & Volland, G. (1985). Adult norms for the Nine Hole Peg Test of finger dexterity. The Occupational Therapy Journal of Research, 5(1), 24-38.",
     "doi": "10.1177/153944928500500102",
     "link_artigo": "https://doi.org/10.1177/153944928500500102",
-    "validacao_brasil": "Oxford Grice, K., et al. (2003); Normas brasileiras em Oliveira, C. S., et al. (2012)."
+    "validacao_brasil": "Oxford Grice, K., et al. (2003); Normas brasileiras em Oliveira, C. S., et al. (2012).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "mal_brazil": {
     "id": "mal_brazil",
@@ -1238,7 +1284,9 @@
     "referencia_abnt": "Saliba, V. A., et al. (2011). Adaptação transcultural e análise das propriedades psicométricas da versão brasileira do instrumento Motor Activity Log. Revista Panamericana de Salud Pública, 30(3), 262-271.",
     "doi": "10.1590/S1020-49892011000900011",
     "link_artigo": "https://doi.org/10.1590/S1020-49892011000900011",
-    "validacao_brasil": "Validada para português brasileiro por Saliba et al. (2011)."
+    "validacao_brasil": "Saliba, V. A., Magalhães, L. C., Faria, C. D. C. M., Laurentino, G. E. C., Cassiano, J. G., & Teixeira-Salmela, L. F. (2011). Adaptação transcultural e análise das propriedades psicométricas da versão brasileira do instrumento Motor Activity Log. Revista Panamericana de Salud Pública, 30(3), 262-271.",
+    "doi_brasil": "10.1590/S1020-49892011000900011",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1020-49892011000900011"
   },
   "catherine_bergego": {
     "id": "catherine_bergego",
@@ -1281,7 +1329,9 @@
     "referencia_abnt": "Azouvi, P., et al. (2003). Behavioral assessment of unilateral neglect: study of the psychometric properties of the Catherine Bergego Scale. Arch Phys Med Rehabil, 84(1), 51-57.",
     "doi": "10.1053/apmr.2003.50062",
     "link_artigo": "https://doi.org/10.1053/apmr.2003.50062",
-    "validacao_brasil": "Amplamente adotada na clínica brasileira de neuroreabilitação em conjunto com testes de cancelamento."
+    "validacao_brasil": "Amplamente adotada na clínica brasileira de neuroreabilitação em conjunto com testes de cancelamento.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "fma_le": {
     "id": "fma_le",
@@ -1318,9 +1368,11 @@
     "interpretacao_clinica": "Quantifica controle motor seletivo e ganhos somatossensoriais de MMII após M1, cerebelo ou S1.",
     "mcid": "Ganho mínimo de 4 a 6 pontos no escore motor da extremidade inferior.",
     "referencia_abnt": "Fugl-Meyer, A. R., et al. (1975). The post-stroke hemiplegic patient. Scand J Rehabil Med, 7(1), 13-31.",
-    "doi": "",
-    "link_artigo": "",
-    "validacao_brasil": "Versão brasileira validada por Maki et al. (2006)."
+    "doi": "10.2340/1650197771331",
+    "link_artigo": "https://doi.org/10.2340/1650197771331",
+    "validacao_brasil": "Maki, T., Quagliato, E. M. A. B., Cacho, E. W. A., Paz, L. P. S., Nascimento, N. H., Inoue, M. M. E. A., & Viana, M. A. (2006). Estudo de confiabilidade da aplicação da escala de Fugl-Meyer no Brasil. Revista Brasileira de Fisioterapia, 10(2), 177-183.",
+    "doi_brasil": "10.1590/S1413-35552006000200007",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1413-35552006000200007"
   },
   "npsi": {
     "id": "npsi",
@@ -1354,7 +1406,9 @@
     "referencia_abnt": "Bouhassira, D., et al. (2004). Development and validation of the Neuropathic Pain Symptom Inventory. Pain, 108(3), 248-257.",
     "doi": "10.1016/j.pain.2003.12.024",
     "link_artigo": "https://doi.org/10.1016/j.pain.2003.12.024",
-    "validacao_brasil": "Validado em português brasileiro por de Andrade et al. (2011)."
+    "validacao_brasil": "de Andrade, D. C., Ferreira, K. A., de Sá, J. A., Stump, P. R., Kaziyama, H. H., Galhardoni, R., et al. (2011). Psychometric validation of the Portuguese version of the Neuropathic Pain Symptoms Inventory. Health and Quality of Life Outcomes, 9, 107.",
+    "doi_brasil": "10.1186/1477-7525-9-107",
+    "link_validacao_brasil": "https://doi.org/10.1186/1477-7525-9-107"
   },
   "bpi": {
     "id": "bpi",
@@ -1387,8 +1441,10 @@
     "mcid": "Redução ≥ 1,0 a 1,5 ponto na média de interferência.",
     "referencia_abnt": "Cleeland, C. S., & Ryan, K. M. (1994). Pain assessment: global use of the Brief Pain Inventory. Ann Acad Med Singapore, 23(2), 129-138.",
     "doi": "",
-    "link_artigo": "",
-    "validacao_brasil": "Validado em português brasileiro por Ferreira et al. (2011)."
+    "link_artigo": "https://pubmed.ncbi.nlm.nih.gov/8080219/",
+    "validacao_brasil": "Ferreira, K. A., Teixeira, M. J., Mendoza, T. R., & Cleeland, C. S. (2011). Validation of brief pain inventory to Brazilian patients with pain. Supportive Care in Cancer, 19(4), 505-511.",
+    "doi_brasil": "10.1007/s00520-010-0844-7",
+    "link_validacao_brasil": "https://doi.org/10.1007/s00520-010-0844-7"
   },
   "ssa": {
     "id": "ssa",
@@ -1422,7 +1478,9 @@
     "referencia_abnt": "Perry, L. (2001). Screening swallowing function of patients with acute stroke. Part one: Identification, implementation and initial evaluation of a screening tool for use by nurses. J Clin Nurs, 10(4), 463-473.",
     "doi": "10.1046/j.1365-2702.2001.00501.x",
     "link_artigo": "https://doi.org/10.1046/j.1365-2702.2001.00501.x",
-    "validacao_brasil": "Aplicar exclusivamente com acompanhamento fonoaudiológico especializado em disfagia."
+    "validacao_brasil": "Aplicar exclusivamente com acompanhamento fonoaudiológico especializado em disfagia.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "doss": {
     "id": "doss",
@@ -1464,7 +1522,9 @@
     "referencia_abnt": "O'Neil, K. H., et al. (1999). The Dysphagia Outcome and Severity Scale. Dysphagia, 14(3), 139-145.",
     "doi": "10.1007/PL00009595",
     "link_artigo": "https://doi.org/10.1007/PL00009595",
-    "validacao_brasil": "Utilizada rotineiramente em conjunto com FOIS e videodeglutograma."
+    "validacao_brasil": "Utilizada rotineiramente em conjunto com FOIS e videodeglutograma.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "masa": {
     "id": "masa",
@@ -1502,7 +1562,9 @@
     "referencia_abnt": "Mann, G. (2002). MASA: The Mann Assessment of Swallowing Ability. Singular/Thomson Learning.",
     "doi": "10.1016/j.jstrokecerebrovasdis.2009.03.007",
     "link_artigo": "https://doi.org/10.1016/j.jstrokecerebrovasdis.2009.03.007",
-    "validacao_brasil": "Conduzir por fonoaudiólogo especializado em disfagia."
+    "validacao_brasil": "Conduzir por fonoaudiólogo especializado em disfagia.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "mtl_brasil": {
     "id": "mtl_brasil",
@@ -1536,7 +1598,9 @@
     "referencia_abnt": "Parente, M. A. M. P., Fonseca, R. P., Pagliarin, K. C., et al. (2016). Bateria Montreal-Toulouse de Avaliação da Linguagem (MTL-Brasil). Vetor Editora.",
     "doi": "10.3109/02687038.2014.919315",
     "link_artigo": "https://doi.org/10.3109/02687038.2014.919315",
-    "validacao_brasil": "Adaptada e normatizada para a população brasileira (Parente, Fonseca, Pagliarin et al.)."
+    "validacao_brasil": "Pagliarin, K. C., Ortiz, K. Z., Parente, M. A. M. P., Arteche, A., Joanette, Y., Nespoulous, J. L., & Fonseca, R. P. (2014). Montreal-Toulouse language assessment battery for aphasia: validity and reliability evidence. NeuroRehabilitation, 34(3), 463-471.",
+    "doi_brasil": "10.3233/NRE-141057",
+    "link_validacao_brasil": "https://doi.org/10.3233/NRE-141057"
   },
   "token_test": {
     "id": "token_test",
@@ -1568,9 +1632,11 @@
     "interpretacao_clinica": "Complementa a MTL-Brasil na quantificação da compreensão sintática auditiva.",
     "mcid": "Aumento ≥ 3 pontos na compreensão verbal.",
     "referencia_abnt": "De Renzi, E., & Faglioni, P. (1978). Normative data and screening power of a shortened version of the Token Test. Cortex, 14(1), 41-49.",
-    "doi": "",
-    "link_artigo": "",
-    "validacao_brasil": "Versão reduzida normatizada e utilizada na prática fonoaudiológica e neuropsicológica no Brasil."
+    "doi": "10.1016/s0010-9452(78)80006-9",
+    "link_artigo": "https://doi.org/10.1016/s0010-9452(78)80006-9",
+    "validacao_brasil": "Versão reduzida normatizada e utilizada na prática fonoaudiológica e neuropsicológica no Brasil.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "hdrs_21": {
     "id": "hdrs_21",
@@ -1608,7 +1674,9 @@
     "referencia_abnt": "Hamilton, M. (1960). A rating scale for depression. J Neurol Neurosurg Psychiatry, 23(1), 56-62.",
     "doi": "10.1136/jnnp.23.1.56",
     "link_artigo": "https://doi.org/10.1136/jnnp.23.1.56",
-    "validacao_brasil": "Versão brasileira adaptada por Moreno & Moreno (1998)."
+    "validacao_brasil": "Versão brasileira adaptada por Moreno & Moreno (1998).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "madrs": {
     "id": "madrs",
@@ -1646,7 +1714,9 @@
     "referencia_abnt": "Montgomery, S. A., & Asberg, M. (1979). A new depression scale designed to be sensitive to change. Br J Psychiatry, 134, 382-389.",
     "doi": "10.1002/mpr.1388",
     "link_artigo": "https://doi.org/10.1002/mpr.1388",
-    "validacao_brasil": "Quilty et al. (2013) · Crosswalk HRSD/MADRS (Chen et al., 2025)."
+    "validacao_brasil": "Quilty et al. (2013) · Crosswalk HRSD/MADRS (Chen et al., 2025).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "bai": {
     "id": "bai",
@@ -1678,9 +1748,11 @@
     "interpretacao_clinica": "Instrumento validado no Brasil recomendado para suprir ausência de validação nacional da HAM-A.",
     "mcid": "Redução ≥ 25% a 50% do escore basal.",
     "referencia_abnt": "Beck, A. T., et al. (1988). An inventory for measuring clinical anxiety: psychometric properties. J Consult Clin Psychol, 56(6), 893-897.",
-    "doi": "",
-    "link_artigo": "",
-    "validacao_brasil": "Validada para a população brasileira (Cunha, 2001)."
+    "doi": "10.1037/0022-006X.56.6.893",
+    "link_artigo": "https://doi.org/10.1037/0022-006X.56.6.893",
+    "validacao_brasil": "Validada para a população brasileira (Cunha, 2001).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "gad_7": {
     "id": "gad_7",
@@ -1714,7 +1786,9 @@
     "referencia_abnt": "Spitzer, R. L., et al. (2006). A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med, 166(10), 1092-1097.",
     "doi": "10.1001/archinte.166.10.1092",
     "link_artigo": "https://doi.org/10.1001/archinte.166.10.1092",
-    "validacao_brasil": "Validada para português brasileiro (Moreno et al., 2016)."
+    "validacao_brasil": "Moreno, A. L., DeSousa, D. A., Souza, A. M. A., Manfro, G. G., Salum, G. A., Koller, S. H., Osório, F. L., & Crippa, J. A. S. (2016). Factor structure, reliability, and item parameters of the Brazilian-Portuguese version of the GAD-7 questionnaire. Temas em Psicologia, 24(1), 367-376.",
+    "doi_brasil": "10.9788/TP2016.1-25",
+    "link_validacao_brasil": "https://doi.org/10.9788/TP2016.1-25"
   },
   "dass_21": {
     "id": "dass_21",
@@ -1748,7 +1822,9 @@
     "referencia_abnt": "Vignola, R. C. B., & Tucci, A. M. (2014). Adaptation and validation of the Depression, Anxiety and Stress Scale (DASS) to Brazilian Portuguese. J Affect Disord, 155, 104-109.",
     "doi": "10.1016/j.jad.2013.10.031",
     "link_artigo": "https://doi.org/10.1016/j.jad.2013.10.031",
-    "validacao_brasil": "Validada no Brasil por Vignola & Tucci (2014)."
+    "validacao_brasil": "Vignola, R. C. B., & Tucci, A. M. (2014). Adaptation and validation of the Depression, Anxiety and Stress Scale (DASS) to Brazilian Portuguese. Journal of Affective Disorders, 155, 104-109.",
+    "doi_brasil": "10.1016/j.jad.2013.10.031",
+    "link_validacao_brasil": "https://doi.org/10.1016/j.jad.2013.10.031"
   },
   "moca": {
     "id": "moca",
@@ -1782,7 +1858,9 @@
     "referencia_abnt": "Nasreddine, Z. S., et al. (2005). The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment. J Am Geriatr Soc, 53(4), 695-699.",
     "doi": "10.1111/j.1532-5415.2005.53221.x",
     "link_artigo": "https://doi.org/10.1111/j.1532-5415.2005.53221.x",
-    "validacao_brasil": "Validada no Brasil por Memória et al. (2013)."
+    "validacao_brasil": "Memória, C. M., Yassuda, M. S., Nakano, E. Y., & Forlenza, O. V. (2013). Brief screening for mild cognitive impairment: validation of the Brazilian version of the Montreal Cognitive Assessment. International Journal of Geriatric Psychiatry, 28(1), 34-40.",
+    "doi_brasil": "10.1002/gps.3787",
+    "link_validacao_brasil": "https://doi.org/10.1002/gps.3787"
   },
   "cornell": {
     "id": "cornell",
@@ -1816,7 +1894,9 @@
     "referencia_abnt": "Alexopoulos, G. S., et al. (1988). Cornell Scale for Depression in Dementia. Biol Psychiatry, 23(3), 271-284.",
     "doi": "10.1016/0006-3223(88)90038-8",
     "link_artigo": "https://doi.org/10.1016/0006-3223(88)90038-8",
-    "validacao_brasil": "Validada no Brasil por Carthery-Goulart et al. (2007)."
+    "validacao_brasil": "Carthery-Goulart, M. T., Areza-Fegyveres, R., Schultz, R. R., Okamoto, I., Caramelli, P., Bertolucci, P. H. F., & Nitrini, R. (2007). Versão brasileira da Escala Cornell de depressão em demência. Arquivos de Neuro-Psiquiatria, 65(3B), 912-915.",
+    "doi_brasil": "10.1590/s0004-282x2007000500037",
+    "link_validacao_brasil": "https://doi.org/10.1590/s0004-282x2007000500037"
   },
   "d2_psico": {
     "id": "d2_psico",
@@ -1851,6 +1931,8 @@
     "doi": "",
     "link_artigo": "",
     "validacao_brasil": "Instrumento psicológico privativo aprovado para uso exclusivo de psicólogos no Brasil.",
+    "doi_brasil": "",
+    "link_validacao_brasil": "",
     "uso_privativo_psicologo": true,
     "nota_uso_privativo": "Uso privativo de psicólogos no Brasil (CFP/SATEPSI)."
   },
@@ -1887,6 +1969,8 @@
     "doi": "",
     "link_artigo": "",
     "validacao_brasil": "Instrumento privativo de psicólogos regulamentado no Brasil (CFP/SATEPSI).",
+    "doi_brasil": "",
+    "link_validacao_brasil": "",
     "uso_privativo_psicologo": true,
     "nota_uso_privativo": "Uso privativo de psicólogos no Brasil (CFP/SATEPSI)."
   },
@@ -1923,6 +2007,8 @@
     "doi": "",
     "link_artigo": "",
     "validacao_brasil": "Instrumento de uso privativo de psicólogos no Brasil.",
+    "doi_brasil": "",
+    "link_validacao_brasil": "",
     "uso_privativo_psicologo": true,
     "nota_uso_privativo": "Uso privativo de psicólogos no Brasil (CFP/SATEPSI)."
   },
@@ -1958,7 +2044,9 @@
     "referencia_abnt": "Folio, M. R., & Fewell, R. R. (2000). Peabody Developmental Motor Scales (2nd ed.). Pro-Ed.",
     "doi": "",
     "link_artigo": "",
-    "validacao_brasil": "Instrumento internacional utilizado em reabilitação pediátrica no Brasil."
+    "validacao_brasil": "Instrumento internacional utilizado em reabilitação pediátrica no Brasil.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "quest": {
     "id": "quest",
@@ -1992,7 +2080,9 @@
     "referencia_abnt": "DeMatteo, C., et al. (1993). The reliability and validity of the Quality of Upper Extremity Skills Test. Phys Occup Ther Pediatr, 13(2), 1-18.",
     "doi": "10.1080/J006v13n02_01",
     "link_artigo": "https://doi.org/10.1080/J006v13n02_01",
-    "validacao_brasil": "Instrumento padrão-ouro na avaliação qualitativa bimanual em Paralisia Cerebral."
+    "validacao_brasil": "Instrumento padrão-ouro na avaliação qualitativa bimanual em Paralisia Cerebral.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "bbt": {
     "id": "bbt",
@@ -2026,7 +2116,9 @@
     "referencia_abnt": "Mathiowetz, V., et al. (1985). Adult norms for the Box and Block Test of manual dexterity. Am J Occup Ther, 39(6), 386-391.",
     "doi": "10.5014/ajot.39.6.386",
     "link_artigo": "https://doi.org/10.5014/ajot.39.6.386",
-    "validacao_brasil": "Instrumento amplamente validado e normatizado na terapia ocupacional brasileira."
+    "validacao_brasil": "Instrumento amplamente validado e normatizado na terapia ocupacional brasileira.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "pbs": {
     "id": "pbs",
@@ -2060,7 +2152,9 @@
     "referencia_abnt": "Franjoine, M. R., et al. (2003). Pediatric Balance Scale: a modified version of the Berg Balance Scale for the school-age child with mild to moderate motor impairment. Pediatr Phys Ther, 15(2), 114-128.",
     "doi": "10.1097/01.PEP.0000068117.48023.18",
     "link_artigo": "https://doi.org/10.1097/01.PEP.0000068117.48023.18",
-    "validacao_brasil": "Versão brasileira validada por Ries et al. (2012)."
+    "validacao_brasil": "Ries, L. G. K., Michaelsen, S. M., Soares, P. S. A., Monteiro, V. C., & Allegretti, K. M. G. (2012). Cross-cultural adaptation and reliability analysis of the Brazilian version of Pediatric Balance Scale (PBS). Revista Brasileira de Fisioterapia, 16(3), 205-215.",
+    "doi_brasil": "10.1590/s1413-35552012005000026",
+    "link_validacao_brasil": "https://doi.org/10.1590/s1413-35552012005000026"
   },
   "rbs_r": {
     "id": "rbs_r",
@@ -2094,7 +2188,9 @@
     "referencia_abnt": "Bodfish, J. W., et al. (2000). Varieties of repetitive behavior in autism: comparisons to mental retardation. J Autism Dev Disord, 30(3), 237-243.",
     "doi": "10.1023/A:1005596502855",
     "link_artigo": "https://doi.org/10.1023/A:1005596502855",
-    "validacao_brasil": "Traduzida e utilizada em serviços brasileiros de neurodesenvolvimento e TEA."
+    "validacao_brasil": "Traduzida e utilizada em serviços brasileiros de neurodesenvolvimento e TEA.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "atec": {
     "id": "atec",
@@ -2128,7 +2224,9 @@
     "referencia_abnt": "Rimland, B., & Edelson, S. M. (1999). Autism Treatment Evaluation Checklist (ATEC). Autism Research Institute.",
     "doi": "10.3390/children5020025",
     "link_artigo": "https://doi.org/10.3390/children5020025",
-    "validacao_brasil": "Amplamente empregada em estudos clínicos e seguimento longitudinal no Brasil."
+    "validacao_brasil": "Amplamente empregada em estudos clínicos e seguimento longitudinal no Brasil.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "icars": {
     "id": "icars",
@@ -2162,7 +2260,9 @@
     "referencia_abnt": "Trouillas, P., et al. (1997). International Cooperative Ataxia Rating Scale for pharmacological assessment of the cerebellar syndrome. J Neurol Sci, 145(2), 205-211.",
     "doi": "10.1016/s0022-510x(96)00231-6",
     "link_artigo": "https://doi.org/10.1016/s0022-510x(96)00231-6",
-    "validacao_brasil": "Referência internacional utilizada em conjunto com a escala SARA."
+    "validacao_brasil": "Referência internacional utilizada em conjunto com a escala SARA.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "nfog_q": {
     "id": "nfog_q",
@@ -2196,7 +2296,9 @@
     "referencia_abnt": "Nieuwboer, A., et al. (2009). Reliability of the new freezing of gait questionnaire: agreement between patients with Parkinson's disease and their carers. Gait & Posture, 30(4), 459-463.",
     "doi": "10.1016/j.gaitpost.2009.07.108",
     "link_artigo": "https://doi.org/10.1016/j.gaitpost.2009.07.108",
-    "validacao_brasil": "Versão atualizada adotada na prática clínica especializada em Doença de Parkinson."
+    "validacao_brasil": "Versão atualizada adotada na prática clínica especializada em Doença de Parkinson.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "caps": {
     "id": "caps",
@@ -2230,7 +2332,9 @@
     "referencia_abnt": "Weathers, F. W., et al. (2018). The Clinician-Administered PTSD Scale for DSM-5 (CAPS-5): Development and initial psychometric evaluation in military veterans. Psychol Assess, 30(3), 383-395.",
     "doi": "10.1037/pas0000486",
     "link_artigo": "https://doi.org/10.1037/pas0000486",
-    "validacao_brasil": "Padrão-ouro clínico em português brasileiro para acompanhamento de TEPT."
+    "validacao_brasil": "Padrão-ouro clínico em português brasileiro para acompanhamento de TEPT.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "star_cancellation": {
     "id": "star_cancellation",
@@ -2286,7 +2390,9 @@
     "referencia_abnt": "Halligan, P. W., Cockburn, J., & Wilson, B. A. (1991). The behavioural assessment of visual neglect. Neuropsychological Rehabilitation, 1(1), 5-32. (Desenvolvimento original: Wilson, Cockburn & Halligan, 1987, Arch Phys Med Rehabil, 68(2), 98-102.)",
     "doi": "10.1080/09602019108401377",
     "link_artigo": "https://doi.org/10.1080/09602019108401377",
-    "validacao_brasil": "Amplamente empregado na reabilitação neuropsicológica e fisioterapêutica brasileira pós-AVC como desfecho primário dos ensaios de neuromodulação em heminegligência (Kim et al., 2013 · DOI: 10.1016/j.apmr.2012.12.016)."
+    "validacao_brasil": "Amplamente empregado na reabilitação neuropsicológica e fisioterapêutica brasileira pós-AVC como desfecho primário dos ensaios de neuromodulação em heminegligência (Kim et al., 2013 · DOI: 10.1016/j.apmr.2012.12.016).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   },
   "psqi": {
     "id": "psqi",
@@ -2333,6 +2439,599 @@
     "referencia_abnt": "Buysse, D. J., Reynolds, C. F., Monk, T. H., Berman, S. R., & Kupfer, D. J. (1989). The Pittsburgh Sleep Quality Index: a new instrument for psychiatric practice and research. Psychiatry Research, 28(2), 193-213.",
     "doi": "10.1016/0165-1781(89)90047-4",
     "link_artigo": "https://doi.org/10.1016/0165-1781(89)90047-4",
-    "validacao_brasil": "Traduzido e validado para o português brasileiro por Bertolazi et al. (2011), Sleep Medicine, 12(1), 70-75 · DOI: 10.1016/j.sleep.2010.04.020."
+    "validacao_brasil": "Traduzido e validado para o português brasileiro por Bertolazi et al. (2011), Sleep Medicine, 12(1), 70-75 · DOI: 10.1016/j.sleep.2010.04.020.",
+    "doi_brasil": "10.1016/j.sleep.2010.04.020",
+    "link_validacao_brasil": "https://doi.org/10.1016/j.sleep.2010.04.020"
+  },
+  "mrc": {
+    "id": "mrc",
+    "sigla": "MRC",
+    "nome": "Escala de Força Muscular Medical Research Council (MRC)",
+    "nome_en": "Medical Research Council (MRC) Muscle Strength Scale",
+    "dominio": "Força Muscular Segmentar (Membro Superior e Inferior)",
+    "tempo_aplicacao": "3 a 5 minutos",
+    "publico_alvo": "Pacientes pós-AVC com paresia ou fraqueza muscular proximal/distal, neuropatias periféricas e acompanhamento motor complementar à FMA-UE.",
+    "materiais": "Não requer equipamentos específicos; exame manual padronizado em maca ou cadeira com posicionamento antigravitacional e com gravidade eliminada.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Posicionamento Padronizado",
+        "descricao": "Posicionar o segmento testado de modo a isolar o grupo muscular alvo, estabilizando a articulação proximal para evitar compensações."
+      },
+      {
+        "passo": 2,
+        "titulo": "Teste Contra a Gravidade e Resistência",
+        "descricao": "Solicitar contração ativa máxima contra a gravidade; se completa (grau 3), aplicar resistência manual graduada proximal à articulação distal."
+      },
+      {
+        "passo": 3,
+        "titulo": "Teste com Gravidade Eliminada",
+        "descricao": "Se não vencer a gravidade, reposicionar o membro no plano horizontal e observar movimento ativo (grau 2) ou contração visível/palpável (grau 1)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0",
+        "descricao": "Ausência de contração muscular visível ou palpável."
+      },
+      {
+        "grau": "1",
+        "descricao": "Esboço ou traço de contração, sem movimento articular."
+      },
+      {
+        "grau": "2",
+        "descricao": "Movimento ativo completo com a gravidade eliminada."
+      },
+      {
+        "grau": "3",
+        "descricao": "Movimento ativo completo contra a gravidade, sem resistência adicional."
+      },
+      {
+        "grau": "4",
+        "descricao": "Movimento ativo contra a gravidade e alguma resistência manual."
+      },
+      {
+        "grau": "5",
+        "descricao": "Força muscular normal contra resistência máxima."
+      }
+    ],
+    "interpretacao_clinica": "Instrumento complementar obrigatório à FMA-UE quando o fator limitante no AVC de membro superior é fraqueza muscular. O MRC sum-score (0–60) também auxilia no monitoramento global.",
+    "mcid": "Ganho ≥ 1 grau em grupo muscular alvo ou melhora clinicamente relevante associada à FMA-UE (≥ +5,0 pts).",
+    "referencia_abnt": "Paternostro-Sluga, T., Grim-Stieger, M., Posch, M., Schuhfried, O., Vacariu, G., Mittermaier, C., Bittner, C., & Fialka-Moser, V. (2008). Reliability and validity of the Medical Research Council (MRC) scale and a modified scale for testing muscle strength in patients with radial palsy. Journal of Rehabilitation Medicine, 40(8), 665-671. (Base histórica: Medical Research Council, Aids to the Examination of the Peripheral Nervous System, 1976.)",
+    "doi": "10.2340/16501977-0235",
+    "link_artigo": "https://doi.org/10.2340/16501977-0235",
+    "validacao_brasil": "Amplamente adotada na neurologia e fisioterapia brasileira com confiabilidade interexaminadores validada em paresia pós-AVC e paralisias periféricas (referência metodológica: Paternostro-Sluga et al., 2008).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "mini_bestest": {
+    "id": "mini_bestest",
+    "sigla": "Mini-BESTest",
+    "nome": "Mini Balance Evaluation Systems Test (Mini-BESTest)",
+    "nome_en": "Mini Balance Evaluation Systems Test (Mini-BESTest)",
+    "dominio": "Equilíbrio Dinâmico, Ajustes Posturais e Marcha",
+    "tempo_aplicacao": "10 a 15 minutos",
+    "publico_alvo": "Pacientes pós-AVC em fase de mobilidade funcional, Ataxia Cerebelar, Doença de Parkinson e Paralisia Cerebral com déficit de equilíbrio dinâmico.",
+    "materiais": "Cronômetro, fita métrica, bloco de espuma de densidade média, rampa inclinada de 10°, obstáculo de 23 cm (duas caixas de sapato) e cadeira firme sem braços.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Aplicação das 4 Seções (14 Itens)",
+        "descricao": "Avaliar: (1) Ajustes posturais antecipatórios, (2) Controle postural reativo, (3) Orientação sensorial e (4) Estabilidade na marcha (inclui TUG cognitivo)."
+      },
+      {
+        "passo": 2,
+        "titulo": "Pontuação Ordinal (0 a 2 por item)",
+        "descricao": "Atribuir 0 (incapaz / grave), 1 (moderado) ou 2 (normal). Em itens bilaterais, registrar o pior lado."
+      },
+      {
+        "passo": 3,
+        "titulo": "Soma Total (0 a 28 pontos)",
+        "descricao": "Somar os 14 itens; pontuações menores indicam maior déficit de equilíbrio dinâmico e risco elevado de quedas."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0 a 15 pontos",
+        "descricao": "Déficit acentuado de equilíbrio dinâmico / alto risco de quedas."
+      },
+      {
+        "grau": "16 a 22 pontos",
+        "descricao": "Comprometimento leve a moderado de equilíbrio."
+      },
+      {
+        "grau": "23 a 28 pontos",
+        "descricao": "Equilíbrio dinâmico preservado a bom."
+      }
+    ],
+    "interpretacao_clinica": "Mais sensível que a Escala de Berg (menor efeito teto) para capturar ganhos de equilíbrio dinâmico e marcha após rTMS/tDCS cerebelar ou M1.",
+    "mcid": "Ganho mínimo de 3 a 4 pontos no escore total (0–28).",
+    "referencia_abnt": "Franchignoni, F., Horak, F., Godi, M., Nardone, A., & Giordano, A. (2010). Using psychometric techniques to improve the Balance Evaluation Systems Test: the mini-BESTest. Journal of Rehabilitation Medicine, 42(4), 323-331.",
+    "doi": "10.2340/16501977-0537",
+    "link_artigo": "https://doi.org/10.2340/16501977-0537",
+    "validacao_brasil": "Maia, A. C., Rodrigues-de-Paula, F., Magalhães, L. C., & Teixeira, R. L. L. (2013). Cross-cultural adaptation and analysis of the psychometric properties of the Balance Evaluation Systems Test and MiniBESTest in the elderly and individuals with Parkinson's disease: application of the Rasch model. Brazilian Journal of Physical Therapy, 17(3), 195-217.",
+    "doi_brasil": "10.1590/S1413-35552012005000085",
+    "link_validacao_brasil": "https://doi.org/10.1590/S1413-35552012005000085"
+  },
+  "dgi": {
+    "id": "dgi",
+    "sigla": "DGI",
+    "nome": "Dynamic Gait Index (Índice de Marcha Dinâmica)",
+    "nome_en": "Dynamic Gait Index (DGI)",
+    "dominio": "Marcha Funcional e Adaptação Dinâmica a Tarefas",
+    "tempo_aplicacao": "10 minutos",
+    "publico_alvo": "Pacientes pós-AVC em reabilitação da marcha e equilíbrio dinâmico, idosos e vestibulopatias.",
+    "materiais": "Corredor plano de 6 metros demarcado, dois cones, obstáculo (caixa de sapato) e lance de escadas com corrimão.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Execução das 8 Tarefas de Marcha",
+        "descricao": "Avaliar marcha em superfície plana, mudança de velocidade, giros cefálicos horizontal/vertical, pivô de 180°, transpor obstáculo, contornar cones e subir/descer escadas."
+      },
+      {
+        "passo": 2,
+        "titulo": "Graduação Funcional (0 a 3 por item)",
+        "descricao": "Pontuar 0 (comprometimento grave), 1 (moderado), 2 (leve) ou 3 (normal), observando desequilíbrio, desvio de trajetória e necessidade de auxílio."
+      },
+      {
+        "passo": 3,
+        "titulo": "Interpretação de Risco de Quedas",
+        "descricao": "Escore total varia de 0 a 24 pontos; pontuação ≤ 19 indica maior risco de quedas."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0 a 19 pontos",
+        "descricao": "Comprometimento da marcha dinâmica / risco aumentado de quedas."
+      },
+      {
+        "grau": "20 a 24 pontos",
+        "descricao": "Marcha funcional segura em comunidade."
+      }
+    ],
+    "interpretacao_clinica": "Avalia adaptação da marcha sob demandas sensoriais e cognitivas cotidianas, complementando o TC10m e a BBS.",
+    "mcid": "Ganho ≥ 2 a 3 pontos no escore total (0–24).",
+    "referencia_abnt": "Shumway-Cook, A., & Woollacott, M. H. (1995). Motor Control: Theory and Practical Applications. Baltimore: Williams & Wilkins.",
+    "doi": "",
+    "link_artigo": "",
+    "validacao_brasil": "De Castro, S. M., Perracini, M. R., & Ganança, F. F. (2006). Versão brasileira do Dynamic Gait Index. Revista Brasileira de Otorrinolaringologia, 72(6), 817-825.",
+    "doi_brasil": "10.1590/S0034-72992006000600014",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0034-72992006000600014"
+  },
+  "nrs": {
+    "id": "nrs",
+    "sigla": "NRS",
+    "nome": "Escala Numérica de Dor (NRS — 0 a 10)",
+    "nome_en": "Numeric Rating Scale for Pain (NRS)",
+    "dominio": "Intensidade Subjetiva da Dor Crônica e Neuropática",
+    "tempo_aplicacao": "1 a 2 minutos",
+    "publico_alvo": "Adultos e idosos com dor neuropática central, periférica ou dor do membro fantasma em acompanhamento de rTMS/tDCS.",
+    "materiais": "Formulário clínico impresso ou verbal com numeração inteira de 0 a 10.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Ancoragem Verbal/Visual",
+        "descricao": "Explicar que 0 representa \"nenhuma dor\" e 10 representa \"a pior dor imaginável\"."
+      },
+      {
+        "passo": 2,
+        "titulo": "Registro da Dor Média e Atual",
+        "descricao": "Solicitar ao paciente um único número inteiro (0–10) referente à dor atual e à dor média nas últimas 24 horas antes e após o ciclo."
+      },
+      {
+        "passo": 3,
+        "titulo": "Reavaliação Seriada",
+        "descricao": "Aplicar no mesmo horário em cada sessão/avaliação para calcular redução percentual (critério de resposta em dor neuropática ≥ 20% a 30%)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0",
+        "descricao": "Sem dor."
+      },
+      {
+        "grau": "1 a 3",
+        "descricao": "Dor leve."
+      },
+      {
+        "grau": "4 a 6",
+        "descricao": "Dor moderada."
+      },
+      {
+        "grau": "7 a 10",
+        "descricao": "Dor intensa / grave."
+      }
+    ],
+    "interpretacao_clinica": "Alternativa verbal prática e equivalente à EVA quando há limitação motora visual ou necessidade de coleta rápida em dor neuropática.",
+    "mcid": "Redução ≥ 2 pontos (ou ≥ 30% do valor basal); redução < 20% em 5 sessões sugere resposta insatisfatória na dor neuropática.",
+    "referencia_abnt": "Hawker, G. A., Mian, S., Kendzerska, T., & French, M. (2011). Measures of adult pain: Visual Analog Scale for Pain (VAS Pain), Numeric Rating Scale for Pain (NRS Pain), McGill Pain Questionnaire (MPQ), Short-Form McGill Pain Questionnaire (SF-MPQ), Chronic Pain Grade Scale (CPGS), Short Form-36 Bodily Pain Scale (SF-36 BPS), and Measure of Intermittent and Constant Osteoarthritis Pain (ICOAP). Arthritis Care & Research, 63(S11), S240-S252.",
+    "doi": "10.1002/acr.20543",
+    "link_artigo": "https://doi.org/10.1002/acr.20543",
+    "validacao_brasil": "Martinez, J. E., Grassi, D. C., & Marques, L. G. (2011). Análise da aplicabilidade de três instrumentos de avaliação de dor em distintas unidades de atendimento: ambulatório, enfermaria e urgência. Revista Brasileira de Reumatologia, 51(4), 299-308.",
+    "doi_brasil": "10.1590/S0482-50042011000400002",
+    "link_validacao_brasil": "https://doi.org/10.1590/S0482-50042011000400002"
+  },
+  "tc6min": {
+    "id": "tc6min",
+    "sigla": "TC6min / 6MWT",
+    "nome": "Teste de Caminhada de 6 Minutos (TC6min / 6MWT)",
+    "nome_en": "Six-Minute Walk Test (6MWT)",
+    "dominio": "Capacidade Funcional Submáxima e Resistência na Marcha",
+    "tempo_aplicacao": "10 minutos (6 min de teste)",
+    "publico_alvo": "Pacientes com Doença de Parkinson, Paralisia Cerebral, AVC e Ataxia Cerebelar com marcha independente ou com dispositivo auxiliar.",
+    "materiais": "Corredor plano demarcado de 30 metros, cones, cronômetro, cadeira de repouso, oxímetro de pulso e Escala de Borg.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Preparação e Dados Basais",
+        "descricao": "Aferir PA, FC, SpO₂ e dispneia/fadiga (Borg) após 10 min de repouso; instruir o paciente a caminhar a maior distância possível sem correr durante 6 minutos."
+      },
+      {
+        "passo": 2,
+        "titulo": "Condução Padronizada",
+        "descricao": "Fornecer comandos verbais padronizados a cada minuto, sem encorajamento extra fora do protocolo; permitir pausas se necessário mantendo o cronômetro ligado."
+      },
+      {
+        "passo": 3,
+        "titulo": "Registro da Distância Total",
+        "descricao": "Registrar metros percorridos ao final de 6 min, número de paradas e reavaliar FC, SpO₂ e Borg imediatamente após o término."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Distância (metros)",
+        "descricao": "Registrar distância absoluta e comparar com o valor basal do paciente e equações de referência por idade/sexo/altura."
+      }
+    ],
+    "interpretacao_clinica": "Avalia resistência aeróbica e eficiência locomotora em tarefas prolongadas, complementando o TC10m e o TUG.",
+    "mcid": "Ganho típico clinicamente relevante: ≥ 30 a 50 metros (variando conforme patologia neurológica).",
+    "referencia_abnt": "ATS Committee on Proficiency Standards for Clinical Pulmonary Function Laboratories. (2002). ATS Statement: Guidelines for the Six-Minute Walk Test. American Journal of Respiratory and Critical Care Medicine, 166(1), 111-117.",
+    "doi": "10.1164/ajrccm.166.1.at1102",
+    "link_artigo": "https://doi.org/10.1164/ajrccm.166.1.at1102",
+    "validacao_brasil": "Amplamente padronizado e utilizado em serviços brasileiros de reabilitação neurológica e cardiorrespiratória segundo diretrizes ATS (2002).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "v_rqol": {
+    "id": "v_rqol",
+    "sigla": "V-RQOL / QVV",
+    "nome": "Questionário de Qualidade de Vida em Voz (V-RQOL / QVV)",
+    "nome_en": "Voice-Related Quality of Life (V-RQOL)",
+    "dominio": "Impacto Funcional e Emocional da Disartria / Voz",
+    "tempo_aplicacao": "3 a 5 minutos",
+    "publico_alvo": "Pacientes com ataxia cerebelar e disartria atáxica ou outras disfonias neurogênicas.",
+    "materiais": "Formulário autoaplicável com 10 itens (domínios físico e socioemocional).",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Avaliação das Últimas 2 Semanas",
+        "descricao": "Solicitar ao paciente que responda os 10 itens considerando a gravidade do problema vocal no dia a dia."
+      },
+      {
+        "passo": 2,
+        "titulo": "Pontuação (1 a 5 por item)",
+        "descricao": "Cada item varia de 1 (nunca acontece e não é problema) a 5 (acontece sempre e realmente é um problema ruim)."
+      },
+      {
+        "passo": 3,
+        "titulo": "Conversão em Escore 0–100",
+        "descricao": "Transformar os escores brutos em escala de 0 a 100 (quanto maior o escore, melhor a qualidade de vida em voz)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0 a 100 pontos",
+        "descricao": "Escores mais altos indicam menor impacto vocal e melhor qualidade de vida relacionada à voz."
+      }
+    ],
+    "interpretacao_clinica": "Complementa a avaliação perceptivo-auditiva da disartria (subitens SARA/ICARS e DDK) capturando a percepção do paciente.",
+    "mcid": "Aumento ≥ 10 pontos no escore global (0–100).",
+    "referencia_abnt": "Hogikyan, N. D., & Sethuraman, G. (1999). Validation of an instrument to measure voice-related quality of life (V-RQOL). Journal of Voice, 13(4), 557-569.",
+    "doi": "10.1016/S0892-1997(99)80010-1",
+    "link_artigo": "https://doi.org/10.1016/S0892-1997(99)80010-1",
+    "validacao_brasil": "Gasparini, G., & Behlau, M. (2009). Quality of Life: Validation of the Brazilian Version of the Voice-Related Quality of Life (V-RQOL) Measure. Journal of Voice, 23(1), 76-81.",
+    "doi_brasil": "10.1016/j.jvoice.2007.04.005",
+    "link_validacao_brasil": "https://doi.org/10.1016/j.jvoice.2007.04.005"
+  },
+  "ddk": {
+    "id": "ddk",
+    "sigla": "DDK",
+    "nome": "Taxa de Diadococinesia Oral (DDK)",
+    "nome_en": "Oral Diadochokinesis (DDK) / Alternating & Sequential Motion Rates",
+    "dominio": "Velocidade, Regularidade e Coordenação Articulatória na Disartria",
+    "tempo_aplicacao": "2 a 5 minutos",
+    "publico_alvo": "Pacientes com ataxia cerebelar apresentando disartria atáxica ou lentificação articulatória.",
+    "materiais": "Gravador de áudio digital (microfone a distância constante) e cronômetro.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Taxa de Movimento Alternado (AMR)",
+        "descricao": "Instruir o paciente a repetir rapidamente sílabas isoladas (/pa/, /ta/, /ka/) em um único fôlego por 5 a 8 segundos."
+      },
+      {
+        "passo": 2,
+        "titulo": "Taxa de Movimento Sequencial (SMR)",
+        "descricao": "Solicitar repetição rápida e contínua da sequência trissilábica /pataka/ em um único fôlego."
+      },
+      {
+        "passo": 3,
+        "titulo": "Análise de Velocidade e Regularidade",
+        "descricao": "Calcular sílabas por segundo (síl/s) e variabilidade temporal entre intervalos (marca clássica de disartria atáxica)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Sílabas por segundo (síl/s)",
+        "descricao": "Comparar pré e pós-tratamento quanto à velocidade média, regularidade rítmica e precisão articulatória."
+      }
+    ],
+    "interpretacao_clinica": "Medida acústico-motora sensível para monitorar lentificação e irregularidade rítmica da fala em protocolos cerebelares de ataxia.",
+    "mcid": "Aumento consistente na taxa de emissão (síl/s) e/ou redução na variabilidade temporal intersilábica.",
+    "referencia_abnt": "Ziegler, W. (2002). Task-related factors in oral motor control: Speech and oral diadochokinesis in dysarthria and apraxia of speech. Brain and Language, 80(3), 556-575.",
+    "doi": "10.1006/brln.2001.2614",
+    "link_artigo": "https://doi.org/10.1006/brln.2001.2614",
+    "validacao_brasil": "Procedimento clínico fonoaudiológico padronizado em avaliações de disartria neurogênica no Brasil (análise AMR/SMR).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "das": {
+    "id": "das",
+    "sigla": "DAS",
+    "nome": "Dimensional Apathy Scale (DAS)",
+    "nome_en": "Dimensional Apathy Scale (DAS)",
+    "dominio": "Apatia Multidimensional (Executiva, Emocional e Iniciação)",
+    "tempo_aplicacao": "5 a 10 minutos",
+    "publico_alvo": "Pacientes com Doença de Alzheimer, CCL ou outros transtornos neurodegenerativos com apatia e disfunção executiva.",
+    "materiais": "Questionário de 24 itens (versão autorrelato ou informante/cuidador) com 3 subescalas de 8 itens.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Escolha da Versão",
+        "descricao": "Preferir versão do informante/cuidador quando houver comprometimento cognitivo moderado ou anosognosia."
+      },
+      {
+        "passo": 2,
+        "titulo": "Aplicação dos 24 Itens",
+        "descricao": "Avaliar frequência no último mês nos domínios Executivo, Emocional e Iniciação (escala Likert 0 a 3 por item)."
+      },
+      {
+        "passo": 3,
+        "titulo": "Cálculo das Subescalas (0–24 cada)",
+        "descricao": "Pontuações maiores refletem maior apatia (escore total de 0 a 72)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "0 a 72 pontos",
+        "descricao": "Total das 3 dimensões (Executiva, Emocional e Iniciação; 0–24 por subescala)."
+      }
+    ],
+    "interpretacao_clinica": "Permite diferenciar apatia primária de sintomas depressivos em Alzheimer/CCL durante protocolos de rTMS no CPFDL esquerdo.",
+    "mcid": "Redução clinicamente relevante nas subescalas afetadas ou no escore total em comparação ao basal.",
+    "referencia_abnt": "Radakovic, R., & Abrahams, S. (2014). Developing a new apathy measurement scale: Dimensional Apathy Scale. Psychiatry Research, 219(3), 658-663.",
+    "doi": "10.1016/j.psychres.2014.06.010",
+    "link_artigo": "https://doi.org/10.1016/j.psychres.2014.06.010",
+    "validacao_brasil": "Utilizada internacionalmente e em pesquisa clínica brasileira em neuropsiquiatria e demências como complemento à Escala de Cornell.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "tavec": {
+    "id": "tavec",
+    "sigla": "TAVEC",
+    "nome": "Test de Aprendizaje Verbal España-Complutense (TAVEC)",
+    "nome_en": "Spain-Complutense Verbal Learning Test (TAVEC)",
+    "dominio": "Aprendizagem Verbal e Memória Episódica (Uso Privativo de Psicólogos)",
+    "tempo_aplicacao": "25 a 35 minutos",
+    "publico_alvo": "Adultos e idosos em avaliação neuropsicológica de Doença de Alzheimer e CCL (equivalente espanhol do CVLT).",
+    "materiais": "Manual oficial, listas de palavras (Listas A e B) e protocolo de registro — uso exclusivo de psicólogos habilitados.",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Evocação Imediata (Lista A)",
+        "descricao": "Apresentar 5 tentativas consecutivas de uma lista de 16 palavras agrupadas em 4 categorias semânticas."
+      },
+      {
+        "passo": 2,
+        "titulo": "Lista de Interferência (Lista B) e Evocação Curta",
+        "descricao": "Aplicar lista interferente seguida de evocação livre e com pistas semânticas de curto prazo."
+      },
+      {
+        "passo": 3,
+        "titulo": "Evocação Tardia e Reconhecimento",
+        "descricao": "Após intervalo de 20 minutos, aplicar evocação livre tardia, com pistas e tarefa de reconhecimento."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Escores por Tentativa e Índices",
+        "descricao": "Analisar curva de aprendizagem, evocação livre tardia, intrusões e discriminação de reconhecimento."
+      }
+    ],
+    "interpretacao_clinica": "Instrumento neuropsicológico de memória episódica verbal citado em ensaios europeus de tDCS no CPFDL; no Brasil requer substituição por equivalentes validados e aplicação privativa de psicólogos.",
+    "mcid": "Melhora nos escores z ou pontos brutos de aprendizagem e evocação tardia acima do erro-padrão de medida.",
+    "referencia_abnt": "Benedet, M. J., & Alejandre, M. Á. (1998). TAVEC: Test de Aprendizaje Verbal España-Complutense: Manual. Madrid: TEA Ediciones.",
+    "doi": "",
+    "link_artigo": "",
+    "validacao_brasil": "Manual de referência em língua espanhola; no Brasil, recomenda-se uso privativo de psicólogos (Lei nº 4.119/1962) com equivalentes validados (ex.: RAVLT).",
+    "doi_brasil": "",
+    "link_validacao_brasil": "",
+    "uso_privativo_psicologo": true,
+    "nota_uso_privativo": "Uso privativo de psicólogos no Brasil (CFP/SATEPSI)."
+  },
+  "fer": {
+    "id": "fer",
+    "sigla": "FER",
+    "nome": "Facial Emotion Recognition (Reconhecimento de Emoções Faciais)",
+    "nome_en": "Facial Emotion Recognition Task / Reading the Mind in the Eyes Test",
+    "dominio": "Cognição Social e Reconhecimento de Expressões Faciais no TEA",
+    "tempo_aplicacao": "10 a 15 minutos",
+    "publico_alvo": "Crianças, adolescentes e adultos no Transtorno do Espectro Autista (TEA) em protocolos para domínio social.",
+    "materiais": "Conjunto padronizado de fotografias faciais ou tarefa computadorizada (ex.: expressões básicas de Ekman ou Eyes Test).",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Apresentação dos Estímulos",
+        "descricao": "Exibir faces humanas padronizadas representando emoções básicas ou estados mentais complexos."
+      },
+      {
+        "passo": 2,
+        "titulo": "Escolha Forçada",
+        "descricao": "Solicitar que o avaliado identifique a emoção correspondente dentre as alternativas apresentadas."
+      },
+      {
+        "passo": 3,
+        "titulo": "Registro de Acurácia e Tempo de Reação",
+        "descricao": "Anotar percentual de acertos por categoria emocional e latência média de resposta."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Acurácia (%)",
+        "descricao": "Percentual de respostas corretas em relação ao total de estímulos apresentados."
+      }
+    ],
+    "interpretacao_clinica": "Desfecho específico de cognição social sensível a intervenções de tDCS/rTMS em regiões frontais e temporoparietais no TEA.",
+    "mcid": "Aumento significativo na acurácia de reconhecimento emocional em comparação ao desempenho basal.",
+    "referencia_abnt": "Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I. (2001). The \"Reading the Mind in the Eyes\" Test revised version: A study with normal adults, and adults with Asperger syndrome or high-functioning autism. Journal of Child Psychology and Psychiatry, 42(2), 241-251.",
+    "doi": "10.1111/1469-7610.00715",
+    "link_artigo": "https://doi.org/10.1111/1469-7610.00715",
+    "validacao_brasil": "Utilizado em pesquisas clínicas e avaliações neuropsicológicas de cognição social no Brasil (junto à SRS-2 e VABS).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "gars_2": {
+    "id": "gars_2",
+    "sigla": "GARS-2",
+    "nome": "Gilliam Autism Rating Scale — Second Edition (GARS-2)",
+    "nome_en": "Gilliam Autism Rating Scale — Second Edition (GARS-2)",
+    "dominio": "Triagem e Gravidade de Sintomas do Espectro Autista",
+    "tempo_aplicacao": "10 a 15 minutos",
+    "publico_alvo": "Indivíduos de 3 a 22 anos com Transtorno do Espectro Autista (respondido por pais, cuidadores ou professores).",
+    "materiais": "Protocolo GARS-2 com 42 itens divididos em 3 subescalas (Comportamentos Estereotipados, Comunicação e Interação Social).",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Entrevista / Preenchimento por Informante",
+        "descricao": "Aplicar com cuidador que conheça o avaliado há pelo menos 2 semanas em contexto cotidiano."
+      },
+      {
+        "passo": 2,
+        "titulo": "Pontuação (0 a 3 por item)",
+        "descricao": "Avaliar frequência observada em 6 horas: 0 (nunca observado) até 3 (frequentemente observado)."
+      },
+      {
+        "passo": 3,
+        "titulo": "Cálculo do Índice de Autismo",
+        "descricao": "Converter somas brutas das 3 subescalas em escores padronizados para obter o Autism Index."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Autism Index ≤ 69",
+        "descricao": "Probabilidade improvável de TEA."
+      },
+      {
+        "grau": "70 a 84",
+        "descricao": "Probabilidade possível de TEA."
+      },
+      {
+        "grau": "≥ 85",
+        "descricao": "Probabilidade muito provável / sintomatologia mais acentuada."
+      }
+    ],
+    "interpretacao_clinica": "Auxilia no acompanhamento longitudinal de comportamentos repetitivos, comunicação e interação social em protocolos de neuromodulação no TEA.",
+    "mcid": "Redução consistente no Autism Index e nas subescalas de comunicação/comportamento após o ciclo.",
+    "referencia_abnt": "Pandolfi, V., Magyar, C. I., & Dill, C. A. (2010). Constructs assessed by the GARS-2: Factor analysis of data from the standardization sample. Journal of Autism and Developmental Disorders, 40(9), 1118-1130. (Manual original: Gilliam, J. E., 2006, PRO-ED.)",
+    "doi": "10.1007/s10803-010-0967-1",
+    "link_artigo": "https://doi.org/10.1007/s10803-010-0967-1",
+    "validacao_brasil": "Referência internacional empregada em protocolos de pesquisa clínica em TEA em conjunto com SRS-2, ABC e ATEC.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "vabs": {
+    "id": "vabs",
+    "sigla": "VABS",
+    "nome": "Vineland Adaptive Behavior Scales (VABS)",
+    "nome_en": "Vineland Adaptive Behavior Scales (Vineland-II / Vineland-3)",
+    "dominio": "Comportamento Adaptativo e Autonomia Funcional no TEA",
+    "tempo_aplicacao": "20 a 40 minutos",
+    "publico_alvo": "Crianças, adolescentes e adultos com TEA ou atraso do neurodesenvolvimento (entrevista semiestruturada com cuidador).",
+    "materiais": "Manual oficial e protocolo de entrevista Vineland (domínios: Comunicação, Atividades de Vida Diária, Socialização e Habilidades Motoras).",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Entrevista Semiestruturada",
+        "descricao": "Investigar o que o indivíduo efetivamente faz no cotidiano (não apenas o que consegue fazer sob comando)."
+      },
+      {
+        "passo": 2,
+        "titulo": "Pontuação por Domínio",
+        "descricao": "Pontuar cada comportamento como 0 (nunca), 1 (às vezes) ou 2 (geralmente/habitualmente)."
+      },
+      {
+        "passo": 3,
+        "titulo": "Cálculo do Escore Composto Adaptativo",
+        "descricao": "Obter escores padrão por domínio e o Adaptive Behavior Composite (média = 100, DP = 15)."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "Adaptive Behavior Composite",
+        "descricao": "Média normativa = 100 (DP = 15); valores abaixo de 70 indicam déficit adaptativo significativo."
+      }
+    ],
+    "interpretacao_clinica": "Avalia impacto funcional real no cotidiano (autonomia e socialização) além da redução de sintomas centrais do TEA.",
+    "mcid": "Aumento clinicamente relevante no domínio Socialização ou Comunicação (≥ 2 a 4 pontos no escore padrão).",
+    "referencia_abnt": "Sparrow, S. S., Cicchetti, D. V., & Balla, D. A. (2005). Vineland Adaptive Behavior Scales (2nd ed.). Circle Pines, MN: American Guidance Service. (Revisão atual: Sparrow, Cicchetti, & Saulnier, 2016, Vineland-3, Pearson.)",
+    "doi": "",
+    "link_artigo": "",
+    "validacao_brasil": "Instrumento padrão-ouro internacional para comportamento adaptativo, adotado em centros brasileiros de neurodesenvolvimento e pesquisa em TEA.",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
+  },
+  "cgi": {
+    "id": "cgi",
+    "sigla": "CGI",
+    "nome": "Clinical Global Impression (Impressão Clínica Global — CGI)",
+    "nome_en": "Clinical Global Impressions Scale (CGI-S / CGI-I)",
+    "dominio": "Gravidade Global e Melhora Clínica Global",
+    "tempo_aplicacao": "1 a 2 minutos",
+    "publico_alvo": "Aplicável transversalmente em psiquiatria e neurodesenvolvimento (TEA, Depressão, TAG, TEPT) para síntese clínica global.",
+    "materiais": "Formulário breve de dois itens avaliados pelo clínico: CGI-S (Gravidade) e CGI-I (Melhora Global).",
+    "procedimento_passo_a_passo": [
+      {
+        "passo": 1,
+        "titulo": "Avaliação Basal (CGI-S)",
+        "descricao": "Classificar a gravidade global da condição em relação à experiência clínica do avaliador (1 = normal a 7 = extremamente doente)."
+      },
+      {
+        "passo": 2,
+        "titulo": "Avaliação de Evolução (CGI-I)",
+        "descricao": "Após o ciclo terapêutico, classificar a mudança global comparada ao basal (1 = muitíssimo melhor a 7 = muitíssimo pior)."
+      },
+      {
+        "passo": 3,
+        "titulo": "Critério de Resposta",
+        "descricao": "Pacientes pontuados como 1 (\"muitíssimo melhor\") ou 2 (\"muito melhor\") na CGI-I são habitualmente classificados como respondedores globais."
+      }
+    ],
+    "criterios_pontuacao": [
+      {
+        "grau": "CGI-S (1 a 7)",
+        "descricao": "1 = Normal; 2 = Limítrofe; 3 = Levemente doente; 4 = Moderadamente; 5 = Marcadamente; 6 = Gravemente; 7 = Extremamente doente."
+      },
+      {
+        "grau": "CGI-I (1 a 7)",
+        "descricao": "1 = Muitíssimo melhor; 2 = Muito melhor; 3 = Minimamente melhor; 4 = Sem mudança; 5–7 = Piora leve a acentuada."
+      }
+    ],
+    "interpretacao_clinica": "Ferramenta complementar rápida e padronizada para consolidar impressão global de benefício terapêutico e tolerabilidade.",
+    "mcid": "Escore CGI-I ≤ 2 (\"muito melhor\" ou \"muitíssimo melhor\") ou redução ≥ 1 ponto na CGI-S.",
+    "referencia_abnt": "Busner, J., & Targum, S. D. (2007). The Clinical Global Impressions Scale: Applying a research tool in clinical practice. Psychiatry (Edgmont), 4(7), 28-37. (Base original: Guy, W., 1976, ECDEU Assessment Manual for Psychopharmacology.)",
+    "doi": "",
+    "link_artigo": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2880930/",
+    "validacao_brasil": "Amplamente utilizada na prática psiquiátrica e de neurodesenvolvimento brasileira; guia de aplicação em acesso aberto no PubMed Central (PMC2880930).",
+    "doi_brasil": "",
+    "link_validacao_brasil": ""
   }
 }

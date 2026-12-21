@@ -2,7 +2,7 @@
  * Rede NAPeN — Aplicação Principal da Plataforma Interativa de Prescrição
  * Standalone: Navegação oficial na barra turquesa com dropdown no hover,
  * seleção sob demanda (via dropdown ou busca instantânea), seletor de escalas múltiplas (ex: BBS/SARA),
- * modo híbrido para EAM (graus 0 a 4 + percentual), automatismo de desfechos clínicos e rigor acadêmico ABNT.
+ * modo híbrido para EAM (graus 0 a 4 + percentual), automatismo de desfechos clínicos e rigor científico.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -237,6 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const scaleGuideRefAbnt = document.getElementById('scaleGuideRefAbnt');
   const scaleGuideDoiLink = document.getElementById('scaleGuideDoiLink');
   const scaleGuideValidacaoBrasil = document.getElementById('scaleGuideValidacaoBrasil');
+  const scaleGuideValidacaoBrasilLink = document.getElementById('scaleGuideValidacaoBrasilLink');
 
   // ==========================================================================
   // 1. Popula Dropdown de Condições na Barra Turquesa (2 Níveis em Cascata)
@@ -3230,6 +3231,19 @@ document.addEventListener('DOMContentLoaded', () => {
     if (str.includes('star_cancellation') || str.includes('cancelamento') || str.includes('estrela')) return 'star_cancellation';
     if (str.includes('bergego') || /\bcbs\b/.test(str)) return 'catherine_bergego';
     if (str.includes('psqi') || str.includes('pittsburgh')) return 'psqi';
+    if (/\bmrc\b/.test(str) || str.includes('medical research council')) return 'mrc';
+    if (str.includes('mini-bestest') || str.includes('mini bestest') || str.includes('minibestest') || str.includes('mini_bestest')) return 'mini_bestest';
+    if (/\bdgi\b/.test(str) || str.includes('dynamic gait')) return 'dgi';
+    if (/\bnrs\b/.test(str) || str.includes('numerica de dor') || str.includes('numeric rating')) return 'nrs';
+    if (str.includes('tc6') || str.includes('6mwt') || str.includes('6 min') || str.includes('6min')) return 'tc6min';
+    if (str.includes('v-rqol') || str.includes('vrqol') || str.includes('v_rqol') || /\bqvv\b/.test(str)) return 'v_rqol';
+    if (/\bddk\b/.test(str) || str.includes('diadococinesia')) return 'ddk';
+    if (/\bdas\b/.test(str) || str.includes('dimensional apathy')) return 'das';
+    if (str.includes('tavec')) return 'tavec';
+    if (/\bfer\b/.test(str) || str.includes('facial emotion') || str.includes('emocoes faciais')) return 'fer';
+    if (str.includes('gars')) return 'gars_2';
+    if (str.includes('vabs') || str.includes('vineland')) return 'vabs';
+    if (/\bcgi\b/.test(str) || str.includes('clinical global impression')) return 'cgi';
     if (str.includes('ashworth') || /\beam\b/.test(str)) return 'eam';
     if (str.includes('fma-le') || str.includes('fma_le') || (str.includes('membro inferior') && str.includes('fugl'))) return 'fma_le';
     if (str.includes('fugl') || str.includes('fma')) return 'fma_ue';
@@ -3344,6 +3358,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
     if (scaleGuideValidacaoBrasil) scaleGuideValidacaoBrasil.innerHTML = linkifyDoisHtml(scale.validacao_brasil || 'Adaptação e normas psicométricas disponíveis em língua portuguesa.');
+    if (scaleGuideValidacaoBrasilLink) {
+      const brDoi = scale.doi_brasil || '';
+      const brUrl = scale.link_validacao_brasil || (brDoi ? `https://doi.org/${brDoi}` : '');
+      if (brUrl && brUrl !== '#') {
+        scaleGuideValidacaoBrasilLink.style.display = 'inline-flex';
+        scaleGuideValidacaoBrasilLink.href = brUrl;
+        scaleGuideValidacaoBrasilLink.textContent = `Acessar Validação no Brasil (${brDoi ? 'DOI: ' + brDoi : 'Link Oficial'}) ↗`;
+      } else {
+        scaleGuideValidacaoBrasilLink.style.display = 'none';
+        scaleGuideValidacaoBrasilLink.href = '#';
+      }
+    }
 
     // Aba inicial: Passo a Passo
     document.querySelectorAll('.scale-tab-btn').forEach((b, idx) => b.classList.toggle('active', idx === 0));

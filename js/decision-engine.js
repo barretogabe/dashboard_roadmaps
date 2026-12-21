@@ -1,6 +1,6 @@
 /**
  * Rede NAPeN — Motor de Prescrição Clínica e Árvore de Decisão
- * Gerencia a lógica de Fator Limitante, parâmetros de indução, diretrizes internacionais ABNT,
+ * Gerencia a lógica de Fator Limitante, parâmetros de indução, diretrizes internacionais,
  * seleção de múltiplas escalas clínicas (ex: BBS e SARA), modo EAM (0, 1, 1+, 2, 3, 4),
  * cálculo automatizado de resposta e ativação de protocolos alternativos.
  */
