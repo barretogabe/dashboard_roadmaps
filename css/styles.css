@@ -4312,5 +4312,203 @@ body {
   }
 }
 
+/* ==========================================================================
+   Aba "Como os Roadmaps foram desenvolvidos" — Etapas, Blocos e GTs
+   ========================================================================== */
+.method-governance-banner {
+  background-color: var(--napen-teal-soft);
+  border-left: 4px solid var(--napen-teal-bar);
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  color: var(--napen-teal-dark);
+  line-height: 1.58;
+}
+
+.method-phases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.method-phase-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--napen-navy);
+  border-radius: 4px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.method-phase-kicker {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #FFFFFF;
+  background-color: var(--napen-teal-dark);
+  padding: 2px 7px;
+  border-radius: 3px;
+}
+
+.method-phase-card h4 {
+  font-size: 0.96rem;
+  color: var(--napen-navy);
+  font-weight: 700;
+  margin: 0;
+}
+
+.method-phase-card p {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.method-section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.method-section-block h3 {
+  font-size: 1.15rem;
+  color: var(--napen-navy);
+  font-weight: 700;
+  margin: 0;
+}
+
+.method-section-block p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.62;
+  margin: 0;
+}
+
+.method-blocks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+}
+
+.method-block-item {
+  background-color: #F4F8F9;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--napen-teal-bar);
+  border-radius: 4px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: var(--text-main);
+  line-height: 1.48;
+}
+
+.method-block-item strong {
+  color: var(--napen-navy);
+  font-size: 0.86rem;
+}
+
+.method-gts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.method-gt-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.method-gt-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.method-gt-badge {
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  background-color: var(--napen-navy);
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-top: 2px;
+}
+
+.method-gt-card-head h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--napen-navy);
+  line-height: 1.32;
+  margin: 0;
+}
+
+.method-members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.method-member-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  background-color: #F8FAFC;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+}
+
+.method-member-avatar {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--napen-teal-soft);
+  border: 1.5px solid var(--napen-teal-bar);
+  color: var(--napen-navy);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.method-member-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.25;
+}
+
+.method-gts-note {
+  font-size: 0.78rem !important;
+  color: var(--text-faint) !important;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .method-phases-grid,
+  .method-gts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 

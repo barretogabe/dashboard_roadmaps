@@ -128,10 +128,10 @@
           </button>
         </div>
 
-        <!-- Botão 4: Como os Protocolos Clínicos Foram Desenvolvidos -->
+        <!-- Botão 3: Como os Roadmaps Foram Desenvolvidos -->
         <div class="nav-item" id="navItemMethod">
           <button class="nav-btn" type="button" id="tabBtnMethod">
-            COMO OS PROTOCOLOS CLÍNICOS FORAM DESENVOLVIDOS
+            COMO OS ROADMAPS FORAM DESENVOLVIDOS
           </button>
         </div>
 
@@ -818,42 +818,215 @@
     </div>
 
     <!-- ====================================================================
-         Aba 3: Metodologia ("Como os Protocolos Clínicos Foram Desenvolvidos")
+         Aba 3: Metodologia ("Como os Roadmaps Foram Desenvolvidos")
          ==================================================================== -->
     <div id="paneMethod" style="display: none;">
       <div class="methodology-container">
         <div class="methodology-header">
-          <h2>Como os Protocolos Clínicos foram desenvolvidos</h2>
+          <h2>Como os Roadmaps foram desenvolvidos</h2>
           <p style="color: var(--text-muted); margin-top: 4px; font-size: 0.95rem;">
-            Processo Metodológico e Diretrizes de Construção dos Algoritmos de Neuromodulação da Rede NAPeN
+            Metodologia Oficial de Elaboração, Construção Visual e Validação Clínica das Árvores de Decisão da Rede NAPeN (Versão 2025–2026)
           </p>
         </div>
 
-        <div style="background-color: var(--napen-teal-soft); border-left: 4px solid var(--napen-teal-bar); padding: 14px 18px; border-radius: var(--radius-md); font-size: 0.88rem; color: var(--napen-teal-dark); line-height: 1.5;">
-          <strong>Governança Científica NAPeN:</strong> Os processos metodológicos de consolidação dos protocolos clínicos estão sendo sistematizados e revisados pelos Grupos de Trabalho (GTs) temáticos da Rede NAPeN. As diretrizes aqui apresentadas sintetizam os consensos internacionais vigentes da versão 2025–2026.
+        <div class="method-governance-banner">
+          <strong>O que é um Roadmap da Rede NAPeN?</strong> É um documento estratégico e fluxograma de tomada de decisão clínica baseado em evidências científicas, criado para alinhar profissionais de saúde em torno de metas e procedimentos padronizados em neuromodulação não invasiva. Os <strong>Roadmaps</strong> foram idealizados no contexto do <strong>VII Simpósio Internacional de Neuromodulação Não Invasiva</strong> por <strong>Grupos de Trabalho (GTs) multidisciplinares</strong> reunindo médicos, fisioterapeutas, terapeutas ocupacionais, fonoaudiólogos, enfermeiros, profissionais de educação física e psicólogos.
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <h3 style="font-size: 1.15rem; color: var(--napen-navy); font-weight: 700;">1. Curadoria Baseada em Evidências e Nível de Evidência (Guidelines)</h3>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
-            A seleção dos protocolos apoia-se em ensaios clínicos de referência específicos de cada protocolo, revisões sistemáticas com metanálise e nas diretrizes da <em>International Federation of Clinical Neurophysiology (IFCN)</em> (Lefaucheur et al., 2017/2020). Os guidelines são utilizados exclusivamente para atribuir o <strong>Nível de Evidência</strong> da intervenção naquela condição (Nível A: Eficácia Estabelecida; Nível B: Eficácia Provável; Nível C: Possivelmente Eficaz), sem se confundir com a avaliação GRADE por desfecho.
+        <!-- Visão Geral das 3 Etapas Oficiais -->
+        <div class="method-phases-grid">
+          <div class="method-phase-card">
+            <span class="method-phase-kicker">Etapa 1</span>
+            <h4>Levantamento Bibliográfico</h4>
+            <p>Estratégia <strong>P-I-O</strong> com descritores MeSH na <strong>MEDLINE/PubMed</strong>, seleção de 3 a 5 metanálises recentes (últimos 5 anos) e extração dos <strong>3 ECRs</strong> de maior tamanho de efeito.</p>
+          </div>
+          <div class="method-phase-card">
+            <span class="method-phase-kicker">Etapa 2</span>
+            <h4>Construção do Infográfico</h4>
+            <p>Fluxogramas separados para <strong>rTMS</strong> (incluindo TBS) e <strong>tDCS</strong> organizados em <strong>6 blocos padronizados</strong>, com referências em norma <strong>APA</strong>.</p>
+          </div>
+          <div class="method-phase-card">
+            <span class="method-phase-kicker">Etapa 3</span>
+            <h4>Validação Clínica</h4>
+            <p>Teste prático por <strong>4 a 5 especialistas</strong> de diferentes regiões durante cerca de <strong>4 semanas</strong>, entrevista estruturada e homologação pelo Comitê Diretivo NAPeN.</p>
+          </div>
+        </div>
+
+        <!-- Seção 1: Etapa 1 — Levantamento Bibliográfico -->
+        <div class="method-section-block">
+          <h3>1. Etapa 1 — Levantamento Bibliográfico Sistemático</h3>
+          <p>
+            <strong>Passo 1 (Termos e estratégia P-I-O):</strong> cada GT definiu por consenso os descritores do <em>MeSH</em> e termos livres (sinônimos e siglas) conectados por operadores booleanos (<code>AND</code> / <code>OR</code>) na estrutura <strong>P-I-O</strong>: <strong>P</strong> (População), <strong>I</strong> (Intervenção de neuromodulação) e <strong>O</strong> (Desfecho — macro e microdesfechos).
+          </p>
+          <p>
+            <strong>Passo 2 (Busca na MEDLINE/PubMed):</strong> a pesquisa foi realizada exclusivamente na base <strong>MEDLINE (via PubMed)</strong> com filtro para <strong>metanálises publicadas nos últimos cinco anos</strong>, visando selecionar de <strong>3 a 5 revisões sistemáticas</strong> relevantes em que o <strong>diamante agrupado não cruze a linha de nulidade</strong> (priorizando maior tamanho de efeito). Na ausência de resultados suficientes, aplicou-se ampliação em duas etapas: (1) remover o termo de desfecho; (2) remover o limite de cinco anos. A qualidade exigiu seleção, avaliação de risco de viés (<em>Cochrane Risk of Bias Tool</em> ou <em>PEDro</em>) e extração em duplicata, uso de métodos estatísticos adequados (MD vs. SMD) e exclusão de revistas predatórias. <em>GTs que já dispunham de umbrella reviews da Rede NAPeN puderam avançar diretamente para a extração de dados.</em>
+          </p>
+          <p>
+            <strong>Passo 3 (Extração em duas partes):</strong> (a) das <em>revisões sistemáticas</em>, extraíram-se os microdesfechos com eficácia comprovada, as medidas de desfecho mais utilizadas e os alvos de estimulação (priorizando maior tamanho de efeito em análises de subgrupo); (b) dos <em>ensaios clínicos aleatorizados (ECRs)</em>, selecionaram-se os <strong>3 estudos com maior tamanho de efeito</strong> e protocolos distintos para extração dos parâmetros completos, resultados do grupo ativo e observações clínicas relevantes.
           </p>
         </div>
 
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <h3 style="font-size: 1.15rem; color: var(--napen-navy); font-weight: 700;">2. Algoritmos Clínicos Estruturados e Transição Sequencial</h3>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
-            Cada protocolo clínico constitui uma árvore de decisão direcionada. A estratificação clínica inicial pelo <strong>Desfecho Clínico / Fator Limitante Principal</strong> define o protocolo inicial mais eficaz após a definição do alvo de aplicação. Diante de resposta insatisfatória na escala avaliada ou de intolerância ao regime vigente, o algoritmo conduz o clínico no <strong>Assistente de Resposta Clínica (Pós-Indução)</strong> pela sequência de protocolos seguintes até a <strong>Seção de Ajustes</strong> e os critérios formais de falha terapêutica, salvaguardando as orientações de segurança e terapias adjuvantes recomendadas.
+        <!-- Seção 2: Etapa 2 — Construção dos Infográficos -->
+        <div class="method-section-block">
+          <h3>2. Etapa 2 — Construção dos Infográficos (Roadmaps rTMS e tDCS)</h3>
+          <p>
+            Cada GT elaborou fluxogramas independentes para protocolos de <strong>rTMS (incluindo Theta Burst)</strong> e <strong>tDCS</strong>, estruturados em seis blocos padronizados:
+          </p>
+          <div class="method-blocks-grid">
+            <div class="method-block-item">
+              <strong>1. Indicação</strong>
+              <span>Macrodesfecho (atividade e participação) desdobrado em microdesfechos (estrutura e função corporal) e respectivas escalas/medidas clínicas viáveis na prática.</span>
+            </div>
+            <div class="method-block-item">
+              <strong>2. Prescrição — Local</strong>
+              <span>Definição dos locais de estimulação priorizando os alvos com maior tamanho de efeito nas metanálises selecionadas.</span>
+            </div>
+            <div class="method-block-item">
+              <strong>3. Prescrição — Parametrização</strong>
+              <span>Protocolos ordenados por evidência e tamanho de efeito, encadeados por setas para ausência de resposta; resultado esperado reportado apenas para o grupo ativo submetido à NIBS.</span>
+            </div>
+            <div class="method-block-item">
+              <strong>4. Ajustes</strong>
+              <span>Protocolos alternativos (outras regiões encefálicas ou populações com benefício para o macrodesfecho) que antecedem a caracterização formal de falha terapêutica.</span>
+            </div>
+            <div class="method-block-item">
+              <strong>5. Informações e Observações</strong>
+              <span>Aspectos de segurança, fatores prognósticos, fase clínica (aguda/subaguda/crônica), número de sessões e terapias associadas.</span>
+            </div>
+            <div class="method-block-item">
+              <strong>6. Referências (Norma APA)</strong>
+              <span>Citações bibliográficas padronizadas segundo as normas da <em>American Psychological Association</em> (<a href="https://apastyle.apa.org/" target="_blank" rel="noopener noreferrer" class="doi-inline-link">APA Style ↗</a>).</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seção 3: Etapa 3 — Validação Clínica -->
+        <div class="method-section-block">
+          <h3>3. Etapa 3 — Validação Clínica com Especialistas</h3>
+          <p>
+            Concluídos os protótipos das Etapas 1 e 2, cada GT selecionou de <strong>4 a 5 especialistas</strong> com experiência clínica comprovada em neuromodulação não invasiva na área correspondente, atuantes em assistência ou pesquisa e oriundos de diferentes regiões do Brasil e América Latina.
+          </p>
+          <p>
+            Os especialistas aplicaram o Roadmap na prática clínica real por aproximadamente <strong>4 semanas</strong> e participaram de entrevista estruturada com base no <em>Questionário de Validação de Roadmaps</em>, avaliando quatro dimensões: <strong>(1) Eficácia e Aplicabilidade</strong>, <strong>(2) Segurança</strong>, <strong>(3) Viabilidade e Implementação</strong> e <strong>(4) Design do Fluxograma</strong>. Após a triagem das sugestões e ajustes finais pelo GT, a versão definitiva foi apresentada e homologada pelo <strong>Comitê Diretivo da Rede NAPeN</strong>.
           </p>
         </div>
 
-        <!-- Seção 3: Metodologia de Cálculo do Tamanho de Efeito -->
+        <!-- Seção 4: Grupos de Trabalho (GTs) Multidisciplinares -->
+        <div class="method-section-block" id="metodologia-gts">
+          <h3>4. Grupos de Trabalho (GTs) Multidisciplinares</h3>
+          <p>
+            Composição oficial dos sete Grupos de Trabalho responsáveis pelo desenvolvimento dos Roadmaps da Rede NAPeN (VII Simpósio Internacional de Neuromodulação Não Invasiva):
+          </p>
+          <div class="method-gts-grid">
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 1</span>
+                <h4>Disfunções motoras pós-AVC (Marcha e Membro Superior)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">KM</span><span class="method-member-name">Kátia Monte-Silva</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">GA</span><span class="method-member-name">Gabriel Antonino</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AZ</span><span class="method-member-name">Aristela Zanona</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">RD</span><span class="method-member-name">Rebeca Dias</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">DM</span><span class="method-member-name">Déborah Marques</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 2</span>
+                <h4>Distúrbios do Movimento (Doença de Parkinson e Ataxia)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">VF</span><span class="method-member-name">Vivian Farahte</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">RB</span><span class="method-member-name">Rodrigo Brito</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">CE</span><span class="method-member-name">Cláudia Eunice</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AY</span><span class="method-member-name">Ana Yaeko</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">TM</span><span class="method-member-name">Thayná Magalhães</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 3</span>
+                <h4>Dor (Musculoesquelética e Neuropática)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">AB</span><span class="method-member-name">Abrahão Baptista</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AM</span><span class="method-member-name">Ana Mércia</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">TL</span><span class="method-member-name">Tiago Lopes</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">RM</span><span class="method-member-name">Rafael Moreira</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">FH</span><span class="method-member-name">Fuad Hazime</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 4</span>
+                <h4>Neuropediatria (Paralisia Cerebral e Autismo)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">JG</span><span class="method-member-name">Juliana Goulardins</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">EC</span><span class="method-member-name">Elisabete Carrara</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AB</span><span class="method-member-name">Anna Baptista</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">JB</span><span class="method-member-name">Juliana Bilhar</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">BS</span><span class="method-member-name">Bibiana Silveira</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">SA</span><span class="method-member-name">Simone Amorim</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 5</span>
+                <h4>Saúde Mental (Depressão e Ansiedade)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">KN</span><span class="method-member-name">Kátia Nunes Sá</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">CG</span><span class="method-member-name">Carlos Henrique Gonçalves</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">IB</span><span class="method-member-name">Igor Barreto</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">GY</span><span class="method-member-name">Gisela Yamauti</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">SS</span><span class="method-member-name">Suzana Smanioto</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 6</span>
+                <h4>Doenças do Envelhecimento (Alzheimer e CCL)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">LS</span><span class="method-member-name">Lívia Shirahige</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AB</span><span class="method-member-name">Adriana Baltar</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">RF</span><span class="method-member-name">Rodrigo Fragoso</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">JE</span><span class="method-member-name">Jamille Evelyn</span></div>
+              </div>
+            </div>
+
+            <div class="method-gt-card">
+              <div class="method-gt-card-head">
+                <span class="method-gt-badge">GT 7</span>
+                <h4>Distúrbios da Comunicação (Linguagem e Disfagia)</h4>
+              </div>
+              <div class="method-members-grid">
+                <div class="method-member-item"><span class="method-member-avatar">AL</span><span class="method-member-name">Adriana Leico</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">MG</span><span class="method-member-name">Maria Lúcia Gurgel</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">AC</span><span class="method-member-name">Ana Cláudia</span></div>
+                <div class="method-member-item"><span class="method-member-avatar">GL</span><span class="method-member-name">Glauce Lippi</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="method-gts-note">
+            Observação: avatares institucionais exibem iniciais provisórias até a disponibilização das fotografias oficiais individuais autorizadas pelos integrantes de cada GT.
+          </p>
+        </div>
+
+        <!-- Seção 5: Metodologia de Cálculo do Tamanho de Efeito -->
         <div id="metodologia-calculo-efeito" style="display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 160px; border-top: 2px solid var(--napen-teal-bar); padding-top: 24px;">
           <h3 style="font-size: 1.15rem; color: var(--napen-navy); font-weight: 700;">
-            3. Como o Tamanho de Efeito (Effect Size) foi Calculado nos Protocolos Clínicos?
+            5. Como o Tamanho de Efeito (Effect Size) foi Calculado nos Roadmaps?
           </h3>
           <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
-            O tamanho de efeito quantifica a magnitude clínica real do benefício produzido pela intervenção ativa em comparação ao controle (placebo/<em>sham</em> ou tratamento habitual). Nos Algoritmos Terapêuticos da Rede NAPeN, os valores reportados baseiam-se na <strong>Diferença de Médias Padronizada (SMD)</strong> calculada pelo <em>d de Cohen</em> ou <em>g de Hedges</em> (para corrigir viés de pequenas amostras), ponderados segundo o modelo de efeitos aleatórios (<em>DerSimonian-Laird</em>):
+            O tamanho de efeito quantifica a magnitude clínica real do benefício produzido pela intervenção ativa em comparação ao controle (placebo/<em>sham</em> ou tratamento habitual). Na plataforma interativa da Rede NAPeN, os valores reportados baseiam-se na <strong>Diferença de Médias Padronizada (SMD)</strong> calculada pelo <em>d de Cohen</em> ou <em>g de Hedges</em> (para corrigir viés de pequenas amostras), ponderados segundo o modelo de efeitos aleatórios (<em>DerSimonian-Laird</em>):
           </p>
           <div style="background-color: var(--bg-page); border: 1px solid var(--border-subtle); padding: 14px 18px; border-radius: var(--radius-md); font-family: monospace; font-size: 0.88rem; color: var(--napen-navy); line-height: 1.5;">
             SMD (d de Cohen) = (Média_Intervenção - Média_Controle) / Desvio_Padrão_Agrupado (SD_pooled)
@@ -863,13 +1036,13 @@
           </p>
         </div>
 
-        <!-- Seção 4: Avaliação Metodológica (AMSTAR 2) e Certeza da Evidência (GRADE) -->
+        <!-- Seção 6: Avaliação Metodológica (AMSTAR 2) e Certeza da Evidência (GRADE) -->
         <div id="metodologia-grade-amstar" style="display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 160px; border-top: 2px solid var(--napen-navy); padding-top: 24px;">
           <h3 style="font-size: 1.15rem; color: var(--napen-navy); font-weight: 700;">
-            4. Qualidade Metodológica (AMSTAR 2) e Certeza da Evidência por Desfecho (GRADE)
+            6. Qualidade Metodológica (AMSTAR 2), Diretrizes (IFCN) e Certeza da Evidência (GRADE)
           </h3>
           <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
-            Para distinguir com precisão o Nível de Evidência de guidelines (IFCN Níveis A, B e C) da avaliação das revisões sistemáticas e da confiança clínica por desfecho, a plataforma utiliza dois referenciais internacionais complementares:
+            Para distinguir com precisão o Nível de Evidência de guidelines internacionais (ex.: IFCN — Lefaucheur et al., 2017/2020: Níveis A, B e C) da avaliação das revisões sistemáticas e da confiança clínica por desfecho, a plataforma utiliza dois referenciais internacionais complementares:
           </p>
           <div style="display: flex; flex-direction: column; gap: 10px; border-left: 3px solid var(--napen-teal-dark); padding-left: 16px;">
             <p style="font-size: 0.9rem; color: var(--text-main); line-height: 1.55;">

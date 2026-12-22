@@ -104,7 +104,7 @@ class TestRedeNAPeNPrescriptionPlatform(unittest.TestCase):
         self.assertIn('PRESCRIÇÃO INTERATIVA', html)
         self.assertIn('BIBLIOTECA DE EVIDÊNCIAS', html)
         self.assertNotIn('BIBLIOTECA DE EVIDÊNCIAS & METANÁLISES', html)
-        self.assertIn('COMO OS PROTOCOLOS CLÍNICOS FORAM DESENVOLVIDOS', html)
+        self.assertIn('COMO OS ROADMAPS FORAM DESENVOLVIDOS', html)
         # Ausência expressa de ponto de interrogação no título da metodologia e navegação
         self.assertNotIn('como os roadmaps de indicação foram desenvolvidos?', html.lower())
         self.assertNotIn('como os roadmaps são feitos?', html.lower())
@@ -1340,14 +1340,24 @@ print('JSC_AUDIT_21_OK');
             'Link #btnScrollToEvidence deve ficar na Calculadora antes do Assistente Pós-Indução'
         )
 
-        # Solução 2: Zero menções visíveis a roadmap / nota no HTML (ignorando IDs técnicos calcRoadmapEffectText)
+        # Solução 2: Zero menções visíveis a RMxx / Nota no HTML e zero 'roadmap' fora da aba Metodologia (#tabBtnMethod / #paneMethod)
         visible_html = re.sub(r'<script.*?</script>', '', html, flags=re.S)
         visible_html = re.sub(r'<!--.*?-->', '', visible_html, flags=re.S)
         visible_text = re.sub(r'<[^>]+>', ' ', visible_html)
         self.assertIsNone(
-            re.search(r'\broadmaps?\b|\bRM\d{2}\b|\bNota\b\s*(?:N\d+|Institucional|de transpar)', visible_text, re.I),
-            'Não deve haver menções visíveis a roadmap, RMxx ou Nota na interface HTML'
+            re.search(r'\bRM\d{2}\b|\bNota\b\s*(?:N\d+|Institucional|de transpar)', visible_text, re.I),
+            'Não deve haver menções visíveis a RMxx ou Nota na interface HTML'
         )
+        clinical_html = re.sub(r'<button[^>]*id="tabBtnMethod"[^>]*>.*?</button>', '', visible_html, flags=re.S)
+        clinical_html = re.sub(r'<div id="paneMethod".*?</div>\s*</main>', '</main>', clinical_html, flags=re.S)
+        clinical_text = re.sub(r'<[^>]+>', ' ', clinical_html)
+        self.assertIsNone(
+            re.search(r'\broadmaps?\b', clinical_text, re.I),
+            'Não deve haver menções visíveis a roadmap fora da aba Como os Roadmaps foram desenvolvidos'
+        )
+        # Conteúdo oficial da aba Como os Roadmaps foram desenvolvidos
+        for marker in ['Como os Roadmaps foram desenvolvidos', 'P-I-O', 'MEDLINE', 'APA Style', '4 a 5 especialistas', 'VII Simpósio Internacional', 'Kátia Monte-Silva', 'metodologia-calculo-efeito', 'metodologia-grade-amstar']:
+            self.assertIn(marker, html, f'Marcador metodológico ausente em index.html: {marker}')
 
         # Solução 4: Zero marcadores (# / * / ** / (&) / Marcador () no HTML visível e nos 3 JSONs + CSS semântico
         self.assertIn('2. Otimização de Dose, Pulsos &amp; Duração', html)
