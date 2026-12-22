@@ -1355,9 +1355,18 @@ print('JSC_AUDIT_21_OK');
             re.search(r'\broadmaps?\b', clinical_text, re.I),
             'Não deve haver menções visíveis a roadmap fora da aba Como os Roadmaps foram desenvolvidos'
         )
-        # Conteúdo oficial da aba Como os Roadmaps foram desenvolvidos
-        for marker in ['Como os Roadmaps foram desenvolvidos', 'P-I-O', 'MEDLINE', 'APA Style', '4 a 5 especialistas', 'VII Simpósio Internacional', 'Kátia Monte-Silva', 'metodologia-calculo-efeito', 'metodologia-grade-amstar']:
+        # Conteúdo oficial e layout editorial limpo da aba Como os Roadmaps foram desenvolvidos
+        for marker in [
+            'Como os Roadmaps foram desenvolvidos', 'P-I-O', 'MEDLINE', 'APA Style',
+            '4 a 5 especialistas', 'VII Simpósio Internacional', 'Kátia Monte-Silva',
+            'metodologia-calculo-efeito', 'metodologia-grade-amstar',
+            'method-stepper', 'method-gt-directory', 'method-example-block',
+            'detailsCalculoEfeito', 'detailsGradeAmstar', 'TUG'
+        ]:
             self.assertIn(marker, html, f'Marcador metodológico ausente em index.html: {marker}')
+        self.assertNotIn('method-member-avatar', html)
+        self.assertNotIn('method-governance-banner', html)
+        self.assertNotIn('avatares institucionais exibem iniciais provisórias', html)
 
         # Solução 4: Zero marcadores (# / * / ** / (&) / Marcador () no HTML visível e nos 3 JSONs + CSS semântico
         self.assertIn('2. Otimização de Dose, Pulsos &amp; Duração', html)

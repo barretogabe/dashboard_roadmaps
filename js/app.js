@@ -3088,12 +3088,28 @@ document.addEventListener('DOMContentLoaded', () => {
       switchTab('method');
       const target = document.getElementById('metodologia-calculo-efeito');
       if (target) {
+        const parentDetails = target.closest('details');
+        if (parentDetails) parentDetails.open = true;
         setTimeout(() => {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }, 120);
       }
     });
   }
+
+  document.querySelectorAll('.method-step-link').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href') || '';
+      if (!href.startsWith('#')) return;
+      const target = document.getElementById(href.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      const headerEl = document.querySelector('.site-header');
+      const offset = (headerEl ? headerEl.offsetHeight : 130) + 18;
+      const top = Math.max(0, window.pageYOffset + target.getBoundingClientRect().top - offset);
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
 
   // ==========================================================================
   // 8. Seletor de Idioma Oficial (Mimetização Rede NAPeN) & Notificações

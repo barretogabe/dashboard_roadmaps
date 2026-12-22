@@ -4313,199 +4313,382 @@ body {
 }
 
 /* ==========================================================================
-   Aba "Como os Roadmaps foram desenvolvidos" — Etapas, Blocos e GTs
+   Aba "Como os Roadmaps foram desenvolvidos" — Layout Editorial Limpo
    ========================================================================== */
-.method-governance-banner {
-  background-color: var(--napen-teal-soft);
-  border-left: 4px solid var(--napen-teal-bar);
-  padding: 14px 18px;
-  border-radius: var(--radius-md);
-  font-size: 0.9rem;
-  color: var(--napen-teal-dark);
-  line-height: 1.58;
+.method-editorial-wrap {
+  max-width: 920px;
+  gap: 36px;
 }
 
-.method-phases-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+.method-lead {
+  color: var(--text-muted);
+  margin-top: 10px;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  max-width: 68ch;
+}
+
+.method-prose {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  max-width: 68ch;
+  margin: 0;
+}
+
+.method-quiet-note {
+  font-size: 0.84rem;
+  color: var(--text-faint);
+  line-height: 1.55;
+  max-width: 66ch;
+  margin: 0;
+}
+
+/* Trilha horizontal única (01 ── 02 ── 03) */
+.method-stepper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0 22px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.method-step-link {
+  display: inline-flex;
+  align-items: center;
   gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease;
 }
 
-.method-phase-card {
+.method-step-link:hover {
+  opacity: 0.78;
+}
+
+.method-step-index {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--napen-navy);
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--napen-navy);
+  background-color: #FFFFFF;
+}
+
+.method-step-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.method-step-copy strong {
+  font-size: 0.86rem;
+  color: var(--napen-navy);
+}
+
+.method-step-copy span {
+  font-size: 0.76rem;
+  color: var(--text-faint);
+}
+
+.method-step-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-subtle);
+  min-width: 24px;
+}
+
+/* Capítulos numerados em grade editorial (número à esquerda, texto à direita) */
+.method-chapter {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 20px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border-subtle);
+  scroll-margin-top: 150px;
+}
+
+.method-chapter-num {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--napen-teal-bar);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  padding-top: 2px;
+}
+
+.method-chapter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.method-chapter-body h3,
+.method-gt-section-head h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--napen-navy);
+  margin: 0;
+}
+
+/* Funil de seleção de evidências (Etapa 01) */
+.method-funnel {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-left: 2px solid var(--napen-teal-bar);
+  padding-left: 18px;
+  max-width: 68ch;
+}
+
+.method-funnel-step {
+  padding: 8px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.method-funnel-step strong {
+  font-size: 0.92rem;
+  color: var(--napen-navy);
+}
+
+.method-funnel-step span {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  line-height: 1.52;
+}
+
+/* Exemplo real do manual */
+.method-example-block {
+  max-width: 68ch;
+  padding: 14px 16px;
+  background-color: #F4F8F9;
+  border-left: 3px solid var(--napen-navy);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.method-example-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--napen-teal-dark);
+}
+
+.method-example-query {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82rem;
+  color: var(--napen-navy);
   background-color: #FFFFFF;
   border: 1px solid var(--border-subtle);
-  border-top: 3px solid var(--napen-navy);
-  border-radius: 4px;
-  padding: 14px 16px;
+  padding: 8px 10px;
+  border-radius: 3px;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.method-example-result {
+  font-size: 0.85rem;
+  color: var(--text-main);
+  line-height: 1.52;
+  margin: 0;
+}
+
+/* Anatomia vertical dos 6 blocos (Etapa 02) */
+.method-anatomy-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: anatomy;
+  max-width: 68ch;
+}
+
+.method-anatomy-list li {
+  counter-increment: anatomy;
+  position: relative;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.method-anatomy-list li:last-child {
+  border-bottom: none;
+}
+
+.method-anatomy-list li strong {
+  color: var(--napen-navy);
+  font-size: 0.88rem;
+}
+
+.method-anatomy-list li strong::before {
+  content: counter(anatomy) ". ";
+  color: var(--napen-teal-dark);
+  font-weight: 700;
+}
+
+/* Critérios da Etapa 03 */
+.method-criteria-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  max-width: 68ch;
+}
+
+.method-criteria-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.method-criteria-list li strong {
+  color: var(--napen-navy);
+  font-size: 0.87rem;
+}
+
+/* Diretório editorial dos 7 GTs (sem caixas aninhadas ou avatares repetidos) */
+.method-gt-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.method-gt-section-head {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.method-phase-kicker {
-  display: inline-block;
-  align-self: flex-start;
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #FFFFFF;
-  background-color: var(--napen-teal-dark);
-  padding: 2px 7px;
-  border-radius: 3px;
+.method-gt-directory {
+  border-top: 1px solid var(--napen-navy);
 }
 
-.method-phase-card h4 {
-  font-size: 0.96rem;
-  color: var(--napen-navy);
-  font-weight: 700;
-  margin: 0;
-}
-
-.method-phase-card p {
-  font-size: 0.84rem;
-  color: var(--text-muted);
-  line-height: 1.5;
-  margin: 0;
-}
-
-.method-section-block {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.method-section-block h3 {
-  font-size: 1.15rem;
-  color: var(--napen-navy);
-  font-weight: 700;
-  margin: 0;
-}
-
-.method-section-block p {
-  font-size: 0.92rem;
-  color: var(--text-muted);
-  line-height: 1.62;
-  margin: 0;
-}
-
-.method-blocks-grid {
+.method-gt-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 10px;
+  grid-template-columns: 270px 1fr;
+  gap: 18px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  align-items: baseline;
 }
 
-.method-block-item {
-  background-color: #F4F8F9;
-  border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--napen-teal-bar);
-  border-radius: 4px;
-  padding: 12px 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  font-size: 0.84rem;
-  color: var(--text-main);
-  line-height: 1.48;
-}
-
-.method-block-item strong {
-  color: var(--napen-navy);
-  font-size: 0.86rem;
-}
-
-.method-gts-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 12px;
-}
-
-.method-gt-card {
-  background-color: #FFFFFF;
-  border: 1px solid var(--border-subtle);
-  border-radius: 4px;
-  padding: 14px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.method-gt-card-head {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-}
-
-.method-gt-badge {
-  display: inline-block;
-  flex-shrink: 0;
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: #FFFFFF;
-  background-color: var(--napen-navy);
-  padding: 2px 7px;
-  border-radius: 3px;
-  margin-top: 2px;
-}
-
-.method-gt-card-head h4 {
+.method-gt-title {
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--napen-navy);
-  line-height: 1.32;
-  margin: 0;
+  line-height: 1.3;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
-.method-members-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 8px;
+.method-gt-title span {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-faint);
 }
 
-.method-member-item {
+.method-gt-members {
+  font-size: 0.88rem;
+  color: var(--text-main);
+  line-height: 1.55;
+}
+
+/* Blocos técnicos recolhíveis */
+.method-tech-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.method-disclosure {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.method-disclosure summary {
+  cursor: pointer;
+  padding: 14px 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--napen-navy);
+  list-style: none;
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 8px;
-  background-color: #F8FAFC;
-  border: 1px solid var(--border-subtle);
-  border-radius: 4px;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.method-member-avatar {
-  width: 34px;
-  height: 34px;
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background-color: var(--napen-teal-soft);
-  border: 1.5px solid var(--napen-teal-bar);
-  color: var(--napen-navy);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+.method-disclosure summary::-webkit-details-marker {
+  display: none;
 }
 
-.method-member-name {
-  font-size: 0.78rem;
+.method-disclosure summary::after {
+  content: "+";
+  font-size: 1.1rem;
   font-weight: 600;
-  color: var(--text-main);
-  line-height: 1.25;
+  color: var(--napen-teal-dark);
 }
 
-.method-gts-note {
-  font-size: 0.78rem !important;
-  color: var(--text-faint) !important;
-  font-style: italic;
+.method-disclosure[open] summary::after {
+  content: "–";
 }
 
-@media (max-width: 768px) {
-  .method-phases-grid,
-  .method-gts-grid {
+.method-disclosure-body {
+  padding: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scroll-margin-top: 150px;
+}
+
+@media (max-width: 720px) {
+  .method-stepper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .method-step-line {
+    display: none;
+  }
+  .method-chapter {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .method-chapter-num {
+    font-size: 1.35rem;
+  }
+  .method-anatomy-list li,
+  .method-gt-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .method-criteria-list {
     grid-template-columns: 1fr;
   }
 }
