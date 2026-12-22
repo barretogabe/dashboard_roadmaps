@@ -4316,7 +4316,8 @@ body {
    Aba "Como os Roadmaps foram desenvolvidos" — Layout Editorial Limpo
    ========================================================================== */
 .method-editorial-wrap {
-  max-width: 920px;
+  max-width: 100%;
+  width: 100%;
   gap: 36px;
 }
 
@@ -4325,14 +4326,12 @@ body {
   margin-top: 10px;
   font-size: 0.98rem;
   line-height: 1.65;
-  max-width: 68ch;
 }
 
 .method-prose {
   font-size: 0.92rem;
   color: var(--text-muted);
   line-height: 1.65;
-  max-width: 68ch;
   margin: 0;
 }
 
@@ -4340,7 +4339,6 @@ body {
   font-size: 0.84rem;
   color: var(--text-faint);
   line-height: 1.55;
-  max-width: 66ch;
   margin: 0;
 }
 
@@ -4448,7 +4446,6 @@ body {
   gap: 0;
   border-left: 2px solid var(--napen-teal-bar);
   padding-left: 18px;
-  max-width: 68ch;
 }
 
 .method-funnel-step {
@@ -4471,7 +4468,6 @@ body {
 
 /* Exemplo real do manual */
 .method-example-block {
-  max-width: 68ch;
   padding: 14px 16px;
   background-color: #F4F8F9;
   border-left: 3px solid var(--napen-navy);
@@ -4513,7 +4509,6 @@ body {
   margin: 0;
   padding: 0;
   counter-reset: anatomy;
-  max-width: 68ch;
 }
 
 .method-anatomy-list li {
@@ -4550,9 +4545,8 @@ body {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px 24px;
-  max-width: 68ch;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 24px;
 }
 
 .method-criteria-list li {
@@ -4665,6 +4659,12 @@ body {
   flex-direction: column;
   gap: 12px;
   scroll-margin-top: 150px;
+}
+
+@media (max-width: 1024px) {
+  .method-criteria-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
